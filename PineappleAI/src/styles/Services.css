@@ -1,0 +1,778 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Source+Sans+Pro:wght@400;600&display=source');
+
+/* ---------------- Main Container ---------------- */
+.services-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 80px 20px 100px;
+  text-align: center;
+  box-sizing: border-box;
+  padding-top: 120px;
+}
+
+/* Adjust padding for smaller screens */
+@media (max-width: 1024px) {
+  .services-container {
+    padding: 60px 15px 80px;
+  }
+  .services-grid-s,
+  .industries-grid {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-container {
+    padding: 60px 15px 80px;
+  }
+  .services-grid-s,
+  .industries-grid {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+/* ---------------- Headings ---------------- */
+.section-title1 {
+  font-family: "Raleway", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 60px;
+  line-height: 1.4;
+}
+
+/* ---------------- Services Grid ---------------- */
+.services-grid-s {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(277px, 1fr));
+  gap: 40px;
+  margin-bottom: 100px;
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  justify-items: center;
+  padding-left: 104px;
+  padding-right: 104px;
+  box-sizing: border-box;
+}
+
+.services-status {
+  grid-column: 1 / -1;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 16px;
+  color: #777;
+  padding: 20px 0;
+}
+
+.service-card-s {
+  background: #fff;
+  border-radius: 30px;
+  box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  height: 100%;
+  min-width: 250px;
+  min-height: 297px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  max-width: 300px; /* Prevents cards from becoming too wide */
+}
+
+.service-card-s:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.service-icon-s {
+  width: 64px;
+  height: 64px;
+  margin-top: 15px;
+  margin-bottom: 25px;
+  object-fit: contain;
+}
+
+.service-title-s {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 30px;
+  color: #5FE26C;
+  text-align: center;
+  text-transform: capitalize;
+  width: 120%;
+  margin-bottom: 16px;
+}
+
+.service-desc-s {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #90BD95;
+  text-align: center;
+  max-width: 100%;
+}
+
+/* Center services grid at intermediate zooms */
+@media (min-width: 1201px) and (max-width: 1919px) {
+  .services-grid-s {
+    padding-left: calc(20px + (104 - 20) * ((100vw - 1200px) / (1920 - 1200)));
+    padding-right: calc(20px + (104 - 20) * ((100vw - 1200px) / (1920 - 1200)));
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+/* ---------------- Tech Header ---------------- */
+.tech-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ---------------- Nav ---------------- */
+.tech-nav {
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+  margin: 18px 0 30px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: -48px;
+}
+
+.tech-nav-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a1a;
+  cursor: pointer;
+  padding: 6px 8px;
+  position: relative;
+}
+
+.tech-nav-btn:hover {
+  color: #25d366;
+}
+
+.tech-nav-btn.active {
+  color: #25d366;
+  font-weight: 600;
+}
+
+.tech-nav-btn.active::after {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #25d366;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+/* ---------------- Tech Stack ---------------- */
+.tech-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 20px;
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tech-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 100%;
+  flex-wrap: nowrap;
+  padding: 10px 0;
+}
+
+
+
+/* Figma Rows */
+.tech-row-1 { max-width: 1200px; gap: 100px; white-space: nowrap; }
+.tech-row-2 { max-width: 1000px; gap: 60px; }
+.tech-row-3 { max-width: 900px; gap: 40px; }
+.tech-row-4 { max-width: 500px; gap: 50px; }
+
+.tech-img-wrap {
+  width: 100px;
+  height: 100px;
+  flex: 0 0 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.tech-img-wrap {
+  transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.tech-img-wrap:hover {
+  transform: translateY(-8px) scale(1.05);
+  filter: brightness(1.1) saturate(1.2);
+  box-shadow: 0 12px 24px rgba(37, 211, 102, 0.25), 0 0 0 4px rgba(37, 211, 102, 0.1);
+}
+
+/* Center tech rows at intermediate zooms */
+@media (min-width: 1201px) and (max-width: 1919px) {
+  .tech-row-1 { max-width: calc(1200px * 0.9); white-space: nowrap; }
+  .tech-row-2 { max-width: calc(1000px * 0.9); }
+  .tech-row-3 { max-width: calc(900px * 0.9); }
+  .tech-row-4 { max-width: calc(500px * 0.9); }
+  .tech-row {
+    margin: 0 auto;
+  }
+}
+
+/* ---------------- Our Process ---------------- */
+.process-header {
+  margin-top: 120px;
+  text-align: center;
+}
+
+.process-title {
+  font-family: "Raleway", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.process-subtitle {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 60px;
+  line-height: 1.4;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(173px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  padding: 10px 0;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.process-card {
+  width: 173px;
+  height: 218px;
+  background: #F7F7F7;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+.process-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 16px 32px rgba(37, 211, 102, 0.25), 0 0 0 4px rgba(37, 211, 102, 0.1);
+  filter: brightness(1.05) saturate(1.1);
+}
+
+.process-icon-box {
+  width: 80px;
+  height: 80px;
+  background: #25d366;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.process-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.process-name {
+  font-family: "Raleway", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.process-underline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.process-underline .line-lg {
+  width: 60px;
+  height: 6px;
+  border-radius: 6px;
+  background: #03962b;
+}
+
+.process-underline .line-sm {
+  width: 20px;
+  height: 6px;
+  border-radius: 6px;
+  background: #03962b;
+}
+
+/* Center process grid at intermediate zooms and prevent wrapping */
+@media (min-width: 1201px) and (max-width: 1919px) {
+  .process-grid {
+    grid-template-columns: repeat(6, 173px); /* Keep 6 columns */
+    max-width: 1188px; /* 6 * 173px + 5 * 30px */
+    margin: 0 auto;
+    padding: 10px 20px;
+  }
+}
+
+/* ---------------- Industries Section ---------------- */
+.industries-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-top: 60px;
+}
+
+.industries-title {
+  font-family: 'Raleway', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+.industries-subtitle {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #555;
+  margin: 0 auto;
+  line-height: 1.4;
+}
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 189px);
+  gap: 36px;
+  margin-top: 70px;
+  width: fit-content;
+  max-width: calc(4 * 189px + 3 * 36px); /* 4 cards + 3 gaps */
+  justify-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+.industries-status {
+  grid-column: 1 / -1;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 16px;
+  color: #777;
+  padding: 20px 0;
+}
+
+.industry-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.16);
+  width: 189px;
+  height: 188px;
+  padding: 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.industry-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.industry-icon {
+  width: 72px;
+  height: 72px;
+  margin-top: 28px;
+  margin-bottom: 5px;
+  object-fit: contain;
+}
+
+.industry-name {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 30px;
+  color: #1A1A1A;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+}
+
+/* Center industries grid at intermediate zooms */
+@media (min-width: 1201px) and (max-width: 1919px) {
+  .industries-grid {
+    grid-template-columns: repeat(4, 189px);
+    width: fit-content;
+    max-width: calc(4 * 189px + 3 * 36px); /* 4 cards + 3 gaps */
+    margin: 0 auto;
+  }
+}
+
+/* ---------------- Responsive ---------------- */
+@media (min-width: 1201px) {
+  .industries-grid {
+    grid-template-columns: repeat(4, 189px);
+    width: fit-content;
+    max-width: calc(4 * 189px + 3 * 36px); /* 4 cards + 3 gaps */
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1200px) {
+  .services-grid-s {
+    grid-template-columns: repeat(2, minmax(277px, 1fr));
+    gap: 30px;
+    padding: 0 40px;
+  }
+  .service-card-s {
+    width: 277px;
+    height: 297px;
+  }
+  .tech-row-1,
+  .tech-row-2,
+  .tech-row-3,
+  .tech-row-4 {
+    max-width: 100%;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  .tech-img-wrap { 
+    width: 80px; 
+    height: 80px; 
+    flex: 0 0 80px;
+  }
+  .process-grid {
+    grid-template-columns: repeat(auto-fit, minmax(173px, 1fr)); /* Allow wrapping for smaller screens */
+    gap: 30px;
+    padding: 0 40px;
+  }
+  .industries-grid {
+    grid-template-columns: repeat(2, 189px);
+    gap: 36px;
+    width: fit-content;
+    max-width: calc(2 * 189px + 1 * 36px); /* 2 cards + 1 gap */
+    margin: 0 auto;
+    padding: 0;
+  }
+  .industry-card {
+    width: 189px;
+    height: 188px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .services-grid-s {
+    padding: 0 30px;
+  }
+  .service-card-s {
+    max-width: 100%;
+    min-height: 280px;
+  }
+  .tech-stack { gap: 30px; }
+  .tech-img-wrap { 
+    width: 70px; 
+    height: 70px; 
+    flex: 0 0 70px;
+  }
+  .tech-nav { gap: 24px; }
+  .tech-nav-btn { font-size: 16px; }
+  .process-grid {
+    gap: 24px;
+    padding: 0 30px;
+  }
+  .process-card {
+    width: 173px;
+    height: 200px;
+    min-height: 200px;
+  }
+  .process-name {
+    font-size: 18px;
+  }
+  .process-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .process-icon-box {
+    width: 70px;
+    height: 70px;
+  }
+  .industries-grid {
+    grid-template-columns: repeat(2, 189px);
+    width: fit-content;
+    max-width: calc(2 * 189px + 1 * 36px); /* 2 cards + 1 gap */
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-title1 { font-size: 36px; }
+  .section-subtitle { font-size: 18px; }
+  .services-grid-s {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0 15px;
+  }
+  .service-card-s {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 280px;
+    padding: 16px;
+  }
+  .service-icon-s {
+    width: 56px;
+    height: 56px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .service-title-s {
+    font-size: 22px;
+    line-height: 28px;
+    width: 100%;
+  }
+  .service-desc-s {
+    font-size: 15px;
+    line-height: 19px;
+  }
+  .tech-stack { gap: 30px; }
+  .tech-img-wrap { 
+    width: 70px; 
+    height: 70px; 
+    flex: 0 0 70px;
+  }
+  .tech-nav { gap: 24px; }
+  .tech-nav-btn { font-size: 16px; }
+  .process-grid {
+    grid-template-columns: repeat(auto-fit, minmax(173px, 1fr));
+    gap: 24px;
+    padding: 0 15px;
+  }
+  .process-card {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 200px;
+  }
+  .process-name {
+    font-size: 18px;
+  }
+  .process-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .process-icon-box {
+    width: 70px;
+    height: 70px;
+  }
+  .industries-grid {
+    grid-template-columns: repeat(2, 189px);
+    gap: 36px;
+    width: fit-content;
+    max-width: calc(2 * 189px + 1 * 36px); /* 2 cards + 1 gap */
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title1 { font-size: 28px; }
+  .section-subtitle { font-size: 16px; }
+  .services-container { padding: 60px 15px 80px; }
+  .services-grid-s {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 10px;
+  }
+  .service-card-s {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 260px;
+    padding: 12px;
+  }
+  .service-icon-s {
+    width: 50px;
+    height: 50px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+  }
+  .service-title-s {
+    font-size: 20px;
+    line-height: 26px;
+  }
+  .service-desc-s {
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .tech-stack { gap: 20px; }
+  .tech-row {
+    gap: 20px;
+    justify-content: center;
+  }
+  .tech-img-wrap { 
+    width: 60px; 
+    height: 60px; 
+    flex: 0 0 60px;
+  }
+  .tech-nav { gap: 18px; }
+  .tech-nav-btn { font-size: 15px; }
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 10px;
+  }
+  .process-card {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 200px;
+    margin: 0 auto;
+  }
+  .industries-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 0;
+  }
+  .industry-card {
+    width: 100%;
+    max-width: 100%;
+    height: 188px;
+  }
+  .industry-icon {
+    width: 54px;
+    height: 54px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+  .industry-name {
+    font-size: 20px;
+    line-height: 26px;
+  }
+}
+
+/* ---------------- Ultra-Wide Screens ---------------- */
+@media (min-width: 1920px) {
+  .services-container { max-width: 1800px; }
+  .services-grid-s {
+    max-width: 1600px;
+    gap: 50px;
+    padding-left: 104px;
+    padding-right: 104px;
+  }
+  .service-card-s {
+    width: 300px;
+    height: 320px;
+    min-width: 300px;
+    min-height: 320px;
+    padding: 24px;
+    max-width: 300px;
+  }
+  .service-icon-s {
+    width: 70px;
+    height: 70px;
+    margin-top: 20px;
+    margin-bottom: 28px;
+  }
+  .service-title-s {
+    font-size: 26px;
+    line-height: 32px;
+    width: 120%;
+  }
+  .service-desc-s {
+    font-size: 17px;
+    line-height: 21px;
+  }
+  .tech-row-1 { max-width: 1400px; }
+  .tech-row-2 { max-width: 1200px; }
+  .tech-row-3 { max-width: 1000px; }
+  .tech-row-4 { max-width: 600px; }
+  .process-grid {
+    grid-template-columns: repeat(6, 173px); /* Ensure 6 columns */
+    max-width: 1600px;
+    gap: 30px;
+  }
+  .process-card {
+    width: 173px;
+    height: 218px;
+  }
+  .industries-grid {
+    grid-template-columns: repeat(4, 189px);
+    width: fit-content;
+    max-width: calc(4 * 189px + 3 * 36px); /* 4 cards + 3 gaps */
+    gap: 36px;
+  }
+  .industry-card {
+    width: 189px;
+    height: 188px;
+  }
+  .industry-icon {
+    width: 72px;
+    height: 72px;
+    margin-top: 30px;
+    margin-bottom: 25px;
+  }
+  .industry-name {
+    font-size: 26px;
+    line-height: 32px;
+  }
+}

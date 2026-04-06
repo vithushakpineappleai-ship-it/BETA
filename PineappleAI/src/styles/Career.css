@@ -1,0 +1,798 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Source+Sans+Pro:wght@400;600;700&display=swap');
+
+/* -------------------------------------------------
+   GLOBAL FIX – Remove underline from <a class="apply-button">
+   Works on desktop, tablet, mobile, hover, focus, etc.
+   ------------------------------------------------- */
+.career-container a.apply-button,
+.career-container a.apply-button:hover,
+.career-container a.apply-button:focus,
+.career-container a.apply-button:active,
+.career-container a.apply-button:visited {
+  text-decoration: none !important;
+  outline: none;
+}
+
+/* =============================== */
+/* Global Box Sizing */
+/* =============================== */
+* {
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/* Career Page Container */
+/* =============================== */
+.career-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 200px 100px 10px 100px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  overflow-x: hidden;
+}
+
+/* =============================== */
+/* Hero Title */
+/* =============================== */
+.career-container .career-title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 20px 0;
+  text-transform: capitalize;
+  max-width: 700px;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+/* =============================== */
+/* Hero Subtitle */
+/* =============================== */
+.career-container .career-subtitle {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  color: #555555;
+  margin: 0 0 40px 0;
+  max-width: 710px;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding-top: 15px;
+}
+
+/* =============================== */
+/* Hero Illustration - Typing Bro */
+/* =============================== */
+.career-container .typing-bro {
+  width: 530px;
+  max-width: 100%;
+  margin-left: auto;
+  margin-top: -400px;
+  display: block;
+  height: auto;
+  aspect-ratio: 530 / 430;
+  object-fit: contain;
+}
+
+/* ============================= */
+/* Responsive Typography - Hero */
+/* ============================= */
+.career-container .career-title.desktop { font-size: 64px; line-height: 75px; }
+.career-container .career-title.tablet { font-size: 48px; line-height: 60px; }
+.career-container .career-title.mobile { font-size: 32px; line-height: 40px; }
+
+.career-container .career-subtitle.desktop { font-size: 32px; line-height: 40px; }
+.career-container .career-subtitle.tablet { font-size: 24px; line-height: 32px; }
+.career-container .career-subtitle.mobile { font-size: 18px; line-height: 24px; }
+
+/* ============================= */
+/* Responsive Adjustments - Hero */
+/* ============================= */
+/* Small tablets / large phones */
+@media screen and (max-width: 1199px) {
+  .career-container {
+    padding: 120px 30px 50px 30px;
+    align-items: center;
+    text-align: center;
+  }
+  .career-container .typing-bro {
+    width: 400px;
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}
+
+/* Mobile phones */
+@media screen and (max-width: 767px) {
+  .career-container {
+    padding: 100px 20px 40px 20px;
+  }
+  .career-container .career-title, .career-container .career-subtitle {
+    text-align: center;
+    max-width: 90%;
+    margin: 0 auto 20px auto;
+  }
+  .career-container .typing-bro {
+    width: 280px;
+    margin-top: 20px;
+  }
+}
+
+/* =============================== */
+/* Interview Process Section */
+/* =============================== */
+.career-container .interview-section {
+  width: 100%;
+  padding: 10px 20px 50px 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* =============================== */
+/* Interview Section Title */
+.career-container .interview-title {
+  font-family: "Raleway";
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #1a1a1a;
+  text-transform: capitalize;
+  margin-top: -40px;
+  margin-bottom: 16px;
+}
+
+/* =============================== */
+/* Interview Section Subtitle */
+.career-container .interview-subtitle {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1a1a1a;
+  max-width: 355px;
+  margin-top: 6px;
+  margin-bottom: 55px;
+}
+
+/* ============================= */
+/* Responsive Adjustments - Interview Section */
+@media screen and (max-width: 1199px) {
+  .career-container .interview-section { padding-top: 50px; margin-top: 30px; }
+  .career-container .interview-title { font-size: 36px; line-height: 44px; }
+  .career-container .interview-subtitle { font-size: 18px; line-height: 22px; max-width: 80%; }
+}
+
+@media screen and (max-width: 767px) {
+  .career-container .interview-section { padding-top: 40px; margin-top: 20px; }
+  .career-container .interview-title { font-size: 28px; line-height: 34px; }
+  .career-container .interview-subtitle { font-size: 16px; line-height: 20px; max-width: 90%; }
+}
+
+/* =============================== */
+/* Interview Steps Outer Wrapper */
+.career-container .interview-steps-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  padding: 0 2vw;
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/* Interview Steps Container */
+.career-container .interview-steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(40px, 8vw, 200px);
+  position: relative;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* =============================== */
+/* Step Wrapper */
+.career-container .step-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  min-width: 150px;
+  flex: 1 1 auto;
+}
+
+/* =============================== */
+/* Step Circles */
+.career-container .step-circles {
+  position: relative;
+  width: 148px;
+  height: 148px;
+}
+
+/* Horizontal connector for desktop/tablet */
+.career-container .step-wrapper:not(:last-child) .step-circles::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: calc(100% + clamp(40px, 8vw, 200px));
+  height: 0;
+  border-top: 6px dashed #03962B;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+/* Remove connector on last circle */
+.career-container .step-wrapper:last-child .step-circles::after {
+  content: none !important;
+}
+
+.career-container .circle.large {
+  position: absolute;
+  width: 148px;
+  height: 148px;
+  top: 0;
+  left: 0;
+  background: #D9D9D9;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.career-container .circle.medium {
+  position: absolute;
+  width: 116px;
+  height: 116px;
+  top: 16px;
+  left: 16px;
+  background: #90BD95;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.career-container .circle.small {
+  position: absolute;
+  width: 76px;
+  height: 76px;
+  top: 36px;
+  left: 36px;
+  background: #03962B;
+  border-radius: 50%;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Step Icon */
+.career-container .step-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* Step Title */
+.career-container .step-title {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 30px;
+  color: #03962B;
+  margin-top: 20px;
+  text-align: center;
+}
+
+/* =============================== */
+/* Responsive Adjustments */
+
+/* Tablet/Desktop */
+@media (max-width: 1199px) {
+  .career-container .step-circles { width: 120px; height: 120px; }
+  .career-container .circle.large { width: 120px; height: 120px; }
+  .career-container .circle.medium { width: 96px; height: 96px; top: 12px; left: 12px; }
+  .career-container .circle.small { width: 60px; height: 60px; top: 30px; left: 30px; }
+  .career-container .step-icon { width: 32px; height: 32px; }
+  .career-container .step-title { font-size: 20px; margin-top: 16px; }
+
+  .career-container .interview-steps {
+    flex-wrap: nowrap;
+    gap: clamp(20px, 5vw, 150px);
+    justify-content: space-between;
+  }
+
+  .career-container .step-wrapper:not(:last-child) .step-circles::after {
+    width: calc(100% + clamp(20px, 5vw, 150px));
+  }
+}
+
+/* Smaller Tablet */
+@media (max-width: 991px) {
+  .career-container .step-wrapper { min-width: 120px; }
+  .career-container .step-circles { width: 100px; height: 100px; }
+  .career-container .circle.large { width: 100px; height: 100px; }
+  .career-container .circle.medium { width: 80px; height: 80px; top: 10px; left: 10px; }
+  .career-container .circle.small { width: 60px; height: 60px; top: 20px; left: 20px; }
+  .career-container .step-icon { width: 28px; height: 28px; }
+}
+
+/* Mobile / vertical mode */
+@media (max-width: 767px) {
+  .career-container .interview-steps-wrapper {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 5vw;
+    width: 100%;
+    position: relative;
+  }
+
+  .career-container .interview-steps {
+    flex-direction: column;
+    gap: 110px;
+    align-items: center;
+    width: 100%;
+    position: relative;
+  }
+
+  .career-container .interview-steps-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: calc(100% - 40px);
+    border-left: 6px dashed #03962B;
+    border-top: none;
+    transform: translateX(-50%) translateY(-50%);
+    z-index: 0;
+  }
+
+  .career-container .step-circles { width: 80px; height: 80px; }
+  .career-container .circle.large { width: 80px; height: 80px; }
+  .career-container .circle.medium { width: 64px; height: 64px; top: 8px; left: 8px; }
+  .career-container .circle.small { width: 48px; height: 48px; top: 16px; left: 16px; }
+  .career-container .step-icon { width: 20px; height: 20px; }
+
+  .career-container .step-wrapper { width: 80px; position: relative; }
+
+  .career-container .step-wrapper:nth-child(odd) .step-title {
+    position: absolute;
+    right: calc(100% + 12px);
+    left: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: right;
+    white-space: normal;
+    max-width: 100px;
+  }
+
+  .career-container .step-wrapper:nth-child(even) .step-title {
+    position: absolute;
+    left: calc(100% + 12px);
+    right: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: left;
+    white-space: normal;
+    max-width: 100px;
+  }
+
+  .career-container .step-title {
+    font-size: 15px;
+    margin-top: 0;
+  }
+
+  .career-container .step-wrapper:not(:last-child) .step-circles::after {
+    content: none;
+  }
+}
+
+/* =============================== */
+/* Enhanced Swing + Glow + Scale */
+@keyframes swing-glow {
+  0% { transform: rotate(0deg) scale(1); box-shadow: 0 0 0 rgba(3, 150, 43, 0); }
+  20% { transform: rotate(10deg) scale(1.1); box-shadow: 0 0 8px rgba(3, 150, 43, 0.4); }
+  40% { transform: rotate(-10deg) scale(1.05); box-shadow: 0 0 12px rgba(3, 150, 43, 0.5); }
+  60% { transform: rotate(5deg) scale(1.08); box-shadow: 0 0 10px rgba(3, 150, 43, 0.45); }
+  80% { transform: rotate(-5deg) scale(1.03); box-shadow: 0 0 6px rgba(3, 150, 43, 0.35); }
+  100% { transform: rotate(0deg) scale(1); box-shadow: 0 0 0 rgba(3, 150, 43, 0); }
+}
+
+.career-container .circle.small:hover .step-icon {
+  animation: swing-glow 0.8s ease-in-out infinite;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.career-container .circle.small .step-icon {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* =============================== */
+/* Career Page - Current Openings */
+/* =============================== */
+.career-container .current-openings-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  padding-top: 40px;
+  margin-top: -40px;
+}
+
+.career-container .current-openings-title {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #1A1A1A;
+  margin: 0 auto 12px auto;
+  width: 100%;
+}
+
+.career-container .current-openings-subtitle {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  text-align: center;
+  color: #1A1A1A;
+  margin: 16px auto 40px auto;
+  width: 100%;
+  max-width: 650px;
+  margin-top: 8px;
+}
+
+/* Cards Container */
+.career-container .current-openings-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+}
+
+/* Individual Card */
+.career-container .current-opening-card {
+  box-sizing: border-box;
+  flex: 1 1 calc(50% - 12px);
+  width: 608px;
+  height: 220px;
+  max-width: 608px;
+  background: #FFFFFF;
+  border: 1px solid #D9D9D9;
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.16);
+  border-radius: 28px;
+  padding: 30px;
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+/* Card content */
+.career-container .job-title {
+  position: absolute;
+  width: calc(100% - 60px);
+  height: 30px;
+  left: 30px;
+  top: 24px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 30px;
+  text-align: left;
+  color: #1A1A1A;
+  margin: 0;
+}
+
+.career-container .job-description {
+  position: absolute;
+  width: calc(100% - 60px);
+  height: 20px;
+  left: 30px;
+  top: 64px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: left;
+  color: #1A1A1A;
+  margin: 0;
+}
+
+/* Tags */
+.career-container .tags {
+  position: absolute;
+  left: 30px;
+  top: 101px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: calc(100% - 60px);
+}
+
+.career-container .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 35px;
+  padding: 7.5px 12px;
+  background: #FFFFFF;
+  border: 1.5px solid #03962B;
+  border-radius: 20px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #03962B;
+  white-space: nowrap;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.career-container .tag-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  transition: filter 0.3s ease;
+}
+
+.career-container .tag:hover {
+  color: #ffffff;
+  background-color: #03962B;
+  border-color: #03962B;
+}
+
+.career-container .tag:hover .tag-icon {
+  filter: brightness(0) invert(1);
+}
+
+.career-container .posted-date {
+  position: absolute;
+  width: 112px;
+  height: 18px;
+  left: 30px;
+  top: 164px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  color: #1A1A1A;
+}
+
+/* =============================== */
+/* Apply Button - Base Styles */
+/* =============================== */
+.career-container .apply-button {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 24px;
+  gap: 10px;
+  width: 182px;
+  height: 44px;
+  left: 396px;
+  top: 121px;
+  background: #03962B;
+  border-radius: 50px;
+  border: none;
+  color: #FFFFFF;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none !important;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.career-container .apply-button:hover {
+  background: #02732a;
+  text-decoration: none !important;
+}
+
+.career-container .apply-button:focus {
+  background: #02732a;
+  box-shadow: 0 0 0 4px rgba(3,150,43,0.4);
+  text-decoration: none !important;
+}
+
+.career-container .apply-button:active {
+  transform: scale(0.97);
+  transition: transform 0.1s ease;
+  text-decoration: none !important;
+}
+
+/* =============================== */
+/* Responsive - Tablet & Mobile (Flex Layout) */
+/* =============================== */
+
+/* Small Laptops and Large Tablets */
+@media screen and (max-width: 1399px) and (min-width: 1200px) {
+  .career-container .current-opening-card {
+    width: 100%;
+    max-width: 550px;
+    height: 210px;
+    padding: 24px;
+    margin: 0 auto;
+  }
+
+  .career-container .job-title { width: calc(100% - 48px); left: 24px; top: 24px; font-size: 22px; line-height: 28px; }
+  .career-container .job-description { width: calc(100% - 48px); left: 24px; top: 60px; font-size: 15px; line-height: 19px; }
+  .career-container .tags { left: 24px; top: 94px; width: calc(100% - 48px); gap: 8px; }
+  .career-container .tag { font-size: 15px; line-height: 19px; padding: 6px 10px; height: 32px; }
+  .career-container .tag-icon { width: 16px; height: 16px; }
+  .career-container .posted-date { left: 24px; top: 156px; font-size: 13px; line-height: 17px; }
+
+  .career-container .apply-button {
+    width: 170px;
+    height: 40px;
+    left: auto;
+    right: 24px;
+    top: 115px;
+    font-size: 15px;
+    padding: 11px 20px;
+  }
+}
+
+/* Medium Tablets and Below - Flex Layout */
+@media screen and (max-width: 1199px) {
+  .career-container .current-opening-card {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+    box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.16);
+    border-radius: 28px;
+    background: #FFFFFF;
+    border: 1px solid #D9D9D9;
+  }
+
+  .career-container .card-content { display: flex; flex-direction: column; }
+
+  .career-container .job-title { position: static; height: auto; width: auto; margin-bottom: 8px; text-align: left; }
+  .career-container .job-description { position: static; height: auto; width: auto; margin-bottom: 12px; text-align: left; }
+  .career-container .tags { position: static; width: auto; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+  .career-container .bottom-row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+  .career-container .posted-date { position: static; width: auto; height: auto; }
+
+  .career-container .apply-button {
+    position: static;
+    width: auto;
+    height: auto;
+    left: auto;
+    top: auto;
+  }
+
+  /* FINAL FIX: Remove underline in flex layout (tablet/mobile) */
+  .career-container a.apply-button,
+  .career-container a.apply-button:hover,
+  .career-container a.apply-button:focus,
+  .career-container a.apply-button:active,
+  .career-container a.apply-button:visited {
+    text-decoration: none !important;
+  }
+}
+
+/* Medium Tablets (768px - 1199px) */
+@media screen and (max-width: 1199px) and (min-width: 768px) {
+  .career-container .current-opening-card { flex: 1 1 calc(50% - 12px); width: 100%; max-width: 600px; padding: 25px; }
+  .career-container .job-title { font-size: 22px; line-height: 28px; margin-bottom: 10px; }
+  .career-container .job-description { font-size: 16px; line-height: 20px; margin-bottom: 12px; }
+  .career-container .tags { gap: 8px; margin-bottom: 16px; }
+  .career-container .tag { font-size: 15px; line-height: 20px; padding: 5px 12px; height: 32px; }
+  .career-container .tag-icon { width: 16px; height: 16px; }
+  .career-container .posted-date { font-size: 14px; line-height: 18px; }
+  .career-container .apply-button { font-size: 15px; padding: 12px 22px; }
+}
+
+/* Small Tablets (481px - 767px) */
+@media screen and (max-width: 767px) and (min-width: 481px) {
+  .career-container .current-opening-card { flex: 1 1 100%; width: 100%; max-width: none; padding: 20px; }
+  .career-container .job-title { font-size: 20px; line-height: 26px; margin-bottom: 8px; }
+  .career-container .job-description { font-size: 15px; line-height: 20px; margin-bottom: 10px; }
+  .career-container .tags { gap: 8px; margin-bottom: 14px; }
+  .career-container .tag { font-size: 14px; line-height: 18px; padding: 4px 10px; height: 28px; }
+  .career-container .tag-icon { width: 16px; height: 16px; }
+  .career-container .posted-date { font-size: 13px; line-height: 18px; }
+  .career-container .apply-button { font-size: 14px; padding: 10px 16px; }
+}
+
+/* Mobile (≤480px) */
+@media screen and (max-width: 480px) {
+  .career-container .current-opening-card { flex: 1 1 100%; width: 100%; max-width: none; padding: 16px; }
+  .career-container .job-title { font-size: 18px; line-height: 24px; margin-bottom: 6px; }
+  .career-container .job-description { font-size: 14px; line-height: 18px; margin-bottom: 8px; }
+  .career-container .tags { gap: 6px; margin-bottom: 12px; }
+  .career-container .tag { font-size: 13px; line-height: 16px; padding: 3px 8px; height: 26px; }
+  .career-container .tag-icon { width: 14px; height: 14px; }
+  .career-container .posted-date { font-size: 12px; line-height: 16px; color: #666; }
+  .career-container .apply-button { font-size: 13px; padding: 10px 14px; }
+}
+
+/* =============================== */
+/* View More Button */
+/* =============================== */
+.career-container .view-more-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 320px;
+  height: 64px;
+  margin: 60px auto 0 auto;
+  border: 1px solid #03962B;
+  border-radius: 30px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+  margin-bottom: 70px;
+  text-decoration: none !important;
+  outline: none;
+}
+
+.career-container .view-more-button:hover {
+  background: #03962B;
+  color: #ffffff;
+  transform: scale(1.03);
+  text-decoration: none !important;
+}
+
+.career-container .view-more-button:focus {
+  background: #03962B;
+  color: #ffffff;
+  text-decoration: none !important;
+  outline: 2px solid #03962B;
+}
+
+.career-container .view-more-button:active {
+  transform: scale(0.97);
+  text-decoration: none !important;
+}
+
+.career-container .view-more-text {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 25px;
+  color: #03962B;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.career-container .view-more-button:hover .view-more-text {
+  color: #ffffff;
+}
+
+@media screen and (max-width: 1199px) {
+  .career-container .view-more-button { width: 280px; height: 60px; margin-top: 50px; }
+  .career-container .view-more-text { font-size: 18px; line-height: 22px; }
+}
+
+@media screen and (max-width: 767px) {
+  .career-container .view-more-button { width: 90%; max-width: 280px; height: 56px; margin-top: 40px; }
+  .career-container .view-more-text { font-size: 16px; line-height: 20px; }
+}

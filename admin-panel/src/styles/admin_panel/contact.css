@@ -1,0 +1,458 @@
+﻿/* =============================== */
+/* Contact Page Wrapper */
+.contact-wrapper {
+  display: flex;
+  flex-direction: column;
+  padding: 14px; /* Scaled from 12px */
+  margin-left: 250px; /* Scaled from 220px */
+  margin-top: 38px; /* Scaled from 80px */
+  min-height: calc(100vh - 91px); /* Adjusts for header */
+  width: calc(100% - 250px); /* Spreads to remaining space */
+  transition: margin-left 0.3s ease, width 0.3s ease;
+  box-sizing: border-box;
+  padding-right: 40px;
+}
+
+/* =============================== */
+/* Responsive Adjustments */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .contact-wrapper {
+    margin-left: 227px; /* Scaled from 200px */
+    width: calc(100% - 227px); /* Spreads to remaining space */
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-wrapper {
+    margin-left: 0; /* Sidebar hidden off-screen */
+    margin-top: 68px; /* Scaled from 60px */
+    width: 100%; /* Full width */
+    min-height: calc(100vh - 68px);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-wrapper {
+    margin-top: 62px; /* Scaled from 55px */
+    min-height: calc(100vh - 62px);
+    padding: 9px; /* Scaled from 8px */
+  }
+}
+
+/* =============================== */
+/* Page Heading */
+.contact-page-heading {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 20px; /* Scaled from 18px */
+  line-height: 25px; /* Scaled from 22px */
+  color: #FFFFFF;
+  margin-bottom: 14px; /* Scaled from 12px */
+}
+
+/* =============================== */
+/* Contact Section */
+.contact-section {
+  background: #0B1739;
+  border: 0.6px solid #343B4F;
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+  border-radius: 11px; /* Scaled from 10px */
+  padding: 18px; /* Scaled from 16px */
+  width: 100%; /* Full width of wrapper */
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+
+/* =============================== */
+/* Header Wrapper (for All Contacts + Counter) */
+.contact-header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 11px; /* Scaled from 10px */
+  padding-bottom: 9px; /* Scaled from 8px */
+  border-bottom: 2px solid #343B4F;
+}
+
+/* Section Header */
+.contact-header {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 17px; /* Scaled from 15px */
+  color: #FFFFFF;
+  margin: 0;
+}
+
+/* Counter */
+.contact-counter {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px; /* Scaled from 14px */
+  line-height: 20px; /* Scaled from 18px */
+  text-align: right;
+  color: #93F02F;
+  width: 111px; /* Scaled from 97.72px */
+  height: 20px; /* Scaled from 18px */
+}
+
+/* =============================== */
+/* Table Rows */
+.contact-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 9px 0; /* Scaled from 8px */
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 15px; /* Scaled from 13px */
+  color: #AEB9E1;
+  border-bottom: none;
+  transition: background 0.3s ease;
+  width: 100%; /* Ensure row stretches fully */
+  flex-wrap: nowrap; /* Prevent wrapping */
+  margin: 0; /* Ensure no gaps */
+}
+
+/* Alternate background for even-numbered rows */
+.alt-row {
+  background: #0A1330;
+  width: calc(100% + 36px); /* Scaled from 32px */
+  margin-left: -18px; /* Scaled from -16px */
+  margin-right: -18px; /* Scaled from -16px */
+  padding: 9px 18px; /* Scaled from 8px 16px */
+}
+
+/* Header row */
+.header-row {
+  font-weight: 600;
+  font-style: normal;
+  font-size: 15px; /* Scaled from 13px */
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  border-bottom: none;
+  width: 100%; /* Ensure header row stretches */
+}
+
+/* =============================== */
+/* Columns Alignment */
+.contact-column {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 9px; /* Scaled from 8px */
+  word-break: break-word;
+  overflow: hidden;
+  flex: 1; /* Equal distribution by default */
+  padding: 0 9px; /* Scaled from 8px */
+}
+
+/* Adjusted column widths to scale dynamically */
+.header-row .contact-column:nth-child(1),
+.contact-row .contact-column:nth-child(1) {
+  flex: 1 0 12%; /* Name, ~12% of available width */
+  min-width: 114px; /* Scaled from 100px */
+}
+
+.header-row .contact-column:nth-child(2),
+.contact-row .contact-column:nth-child(2) {
+  flex: 1 0 18%; /* Email, ~18% */
+  min-width: 159px; /* Scaled from 140px */
+}
+
+.header-row .contact-column:nth-child(3),
+.contact-row .contact-column:nth-child(3) {
+  flex: 1 0 12%; /* Phone Number, ~12% */
+  min-width: 114px; /* Scaled from 100px */
+}
+
+.header-row .contact-column:nth-child(4),
+.contact-row .contact-column:nth-child(4) {
+  flex: 1 0 14%; /* Services, ~14% */
+  min-width: 136px; /* Scaled from 120px */
+}
+
+.header-row .contact-column:nth-child(5),
+.contact-row .contact-column:nth-child(5) {
+  flex: 2 0 34%; /* Message, ~34% */
+  min-width: 227px; /* Scaled from 200px */
+}
+
+.header-row .contact-column:nth-child(6),
+.contact-row .contact-column:nth-child(6) {
+  flex: 0 0 12%; /* Action, ~12% */
+  min-width: 91px; /* Scaled from 80px */
+  justify-content: center; /* Center align title and buttons */
+}
+
+/* Sort icon beside column headings */
+.column-icon {
+  width: 27px; /* Scaled from 24px */
+  height: 27px; /* Scaled from 24px */
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* =============================== */
+/* Action Icons */
+.contact-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center align buttons */
+  gap: 11px; /* Scaled from 10px */
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.icon-btn img {
+  width: 23px; /* Scaled from 20px */
+  height: 23px; /* Scaled from 20px */
+  object-fit: contain;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.85;
+}
+
+/* =============================== */
+/* Pagination Styling */
+.contact-pagination {
+  margin-top: 18px; /* Scaled from 16px */
+  align-self: flex-end; /* Align to the right */
+}
+
+/* =============================== */
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .contact-counter {
+    font-size: 15px; /* Scaled from 13px */
+    width: 102px; /* Scaled from 90px */
+  }
+
+  .contact-column {
+    padding: 0 11px; /* Scaled from 10px */
+  }
+
+  .alt-row {
+    padding: 9px 11px; /* Scaled from 8px 10px */
+  }
+
+  .contact-pagination {
+    align-self: center; /* Center on smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px; /* Scaled from 4px */
+    padding: 14px; /* Scaled from 12px */
+    margin-bottom: 14px; /* Scaled from 12px */
+    width: 100%; /* Full width */
+    background: #0B1739; /* Match .contact-section for regular rows */
+    border: 1px solid #343B4F;
+    border-radius: 9px; /* Scaled from 8px */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Unchanged */
+    animation: fadeIn 0.5s ease-in-out; /* Unchanged */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* Unchanged */
+  }
+
+  .alt-row {
+    background: #0A1330; /* Alternate card background */
+    width: calc(100% + 36px); /* Scaled from 32px */
+    margin-left: -18px; /* Scaled from -16px */
+    margin-right: -18px; /* Scaled from -16px */
+    padding: 14px; /* Scaled from 12px */
+  }
+
+  .header-row {
+    display: none;
+  }
+
+  .contact-column {
+    width: 100%;
+    font-size: 15px; /* Scaled from 13px */
+    flex: none; /* Override flex */
+    padding: 7px 11px; /* Scaled from 6px 10px */
+    gap: 8px; /* Scaled from 7px */
+    text-overflow: ellipsis; /* Handle overflow */
+    white-space: normal; /* Allow wrapping */
+    position: relative;
+  }
+
+  /* Bold labels for stacked columns */
+  .contact-column:nth-child(1)::before {
+    content: "Name: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px; /* Scaled from 5px */
+  }
+
+  .contact-column:nth-child(2)::before {
+    content: "Email: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px; /* Scaled from 5px */
+  }
+
+  .contact-column:nth-child(3)::before {
+    content: "Phone Number: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px; /* Scaled from 5px */
+  }
+
+  .contact-column:nth-child(4)::before {
+    content: "Services: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px; /* Scaled from 5px */
+  }
+
+  .contact-column:nth-child(5)::before {
+    content: "Message: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px; /* Scaled from 5px */
+  }
+
+  .contact-column:nth-child(6)::before {
+    content: "Actions: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px; /* Scaled from 5px */
+  }
+
+  .contact-actions {
+    flex-wrap: wrap;
+    gap: 9px; /* Scaled from 8px */
+    justify-content: flex-start; /* Left-align */
+  }
+
+  .icon-btn {
+    min-width: 55px; /* Scaled from 48px */
+    min-height: 55px; /* Scaled from 48px */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .icon-btn img {
+    width: 23px; /* Scaled from 20px */
+    height: 23px; /* Scaled from 20px */
+  }
+
+  .contact-counter {
+    font-size: 15px; /* Scaled from 13px */
+    width: 102px; /* Scaled from 90px */
+    position: static;
+    text-align: right;
+    margin-left: auto;
+  }
+
+  .contact-header-wrapper {
+    flex-direction: row; /* Side-by-side */
+    justify-content: space-between;
+    align-items: center;
+    gap: 9px; /* Scaled from 8px */
+  }
+
+  /* For long Message column */
+  .contact-column:nth-child(5) {
+    max-height: 170px; /* Scaled from 150px */
+    overflow-y: auto; /* Scroll if too long */
+    white-space: normal;
+  }
+
+  .contact-pagination {
+    align-self: center; /* Center on mobile */
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(11px); } /* Scaled from 10px */
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .contact-row:active {
+    transform: scale(0.98); /* Unchanged */
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 14px; /* Scaled from 12px */
+  }
+
+  .contact-header {
+    font-size: 16px; /* Scaled from 14px */
+    margin-bottom: 9px; /* Scaled from 8px */
+  }
+
+  .contact-page-heading {
+    font-size: 18px; /* Scaled from 16px */
+    line-height: 23px; /* Scaled from 20px */
+  }
+
+  .contact-column {
+    font-size: 14px; /* Scaled from 12px */
+    padding: 6px 9px; /* Scaled from 5px 8px */
+    gap: 7px; /* Scaled from 6px */
+  }
+
+  .icon-btn img {
+    width: 20px; /* Scaled from 18px */
+    height: 20px; /* Scaled from 18px */
+  }
+
+  .icon-btn {
+    min-width: 50px; /* Scaled from 44px */
+    min-height: 50px; /* Scaled from 44px */
+  }
+
+  .contact-counter {
+    font-size: 14px; /* Scaled from 12px */
+    width: 91px; /* Scaled from 80px */
+  }
+
+  .alt-row {
+    width: calc(100% + 28px); /* Scaled from 24px */
+    margin-left: -14px; /* Scaled from -12px */
+    margin-right: -14px; /* Scaled from -12px */
+    padding: 11px; /* Scaled from 10px */
+  }
+
+  .contact-row {
+    padding: 11px; /* Scaled from 10px */
+    margin-bottom: 11px; /* Scaled from 10px */
+  }
+
+  .contact-column:nth-child(5) {
+    max-height: 136px; /* Scaled from 120px */
+  }
+
+  .contact-column::before {
+    font-size: 15px; /* Scaled from 13px */
+  }
+
+  .contact-header-wrapper {
+    flex-direction: column; /* Stack for small screens */
+    align-items: flex-start;
+    gap: 2px; /* Unchanged, small enough */
+  }
+
+  .contact-pagination {
+    align-self: center; /* Center on small screens */
+  }
+}

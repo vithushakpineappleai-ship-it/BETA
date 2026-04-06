@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Source+Sans+Pro:wght@400;600;700&display=swap');
+
+/* ================= Get In Touch ================= */
+.get-in-touch-container {
+  width: 100%;
+  max-width: 945px;
+  height: 294px; /* Matches Figma height */
+  min-height: 200px; /* Minimum height for very small screens */
+  margin: 80px auto; /* Centers the section */
+  border-radius: 10px; /* Matches Figma border-radius */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.get-in-touch-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65); /* Dark overlay */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Align content from top */
+  border-radius: 10px; /* Matches Figma border-radius */
+  text-align: center;
+  box-sizing: border-box;
+  padding: 0 15px; /* Added horizontal padding to prevent edge collision */
+}
+
+.get-in-touch-title {
+  width: 100%;
+  max-width: 862px; /* Matches Figma width */
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 60px; /* Matches Figma line-height */
+  text-align: center;
+  color: #F7F7F7; /* Matches Figma color */
+  margin-top: 54px; /* Matches Figma top: 3096px relative to container top: 3042px */
+  margin-bottom: 16px; /* Space to align button at top: 3232px */
+}
+
+.get-in-touch-btn {
+  width: 130px; /* Matches Figma width */
+  height: 44px; /* Matches Figma height */
+  border-radius: 35px; /* Matches Figma border-radius */
+  background: #03962b; /* Matches Figma background */
+  color: #ffffff; /* Matches Figma color */
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px; /* Matches Figma line-height */
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 16px; /* Aligns button with top: 3232px */
+}
+
+.get-in-touch-btn:hover {
+  background: #027a23;
+}
+
+/* ================= Responsive ================= */
+
+/* Tablet (≤ 992px) */
+@media (max-width: 992px) {
+  .get-in-touch-container {
+    width: 100%; /* Full width to maximize space */
+    height: 260px; /* Scaled for tablet */
+  }
+
+  .get-in-touch-title {
+    width: 90%; /* Reduced width to ensure proper padding */
+    max-width: 90%;
+    font-size: 36px;
+    line-height: 44px;
+    margin-top: 48px;
+    margin-bottom: 14px;
+  }
+
+  .get-in-touch-btn {
+    width: 120px;
+    height: 42px;
+    font-size: 15px;
+    line-height: 18px;
+    margin-top: 14px;
+  }
+}
+
+/* Mobile (≤ 576px) */
+@media (max-width: 576px) {
+  .get-in-touch-container {
+    width: 100%; /* Full width to maximize space */
+    height: 220px; /* Scaled for mobile */
+  }
+
+  .get-in-touch-title {
+    width: 90%;
+    max-width: 90%;
+    font-size: 24px;
+    line-height: 32px;
+    margin-top: 40px;
+    margin-bottom: 12px;
+  }
+
+  .get-in-touch-btn {
+    width: 110px;
+    height: 40px;
+    font-size: 14px;
+    line-height: 17px;
+    margin-top: 12px;
+  }
+}
+
+/* Very Small Screens (≤ 320px) */
+@media (max-width: 320px) {
+  .get-in-touch-container {
+    width: 100%;
+    height: auto; /* Allow flexible height */
+    min-height: 180px; /* Minimum height for very small screens */
+    margin: 50px auto; /* Reduced top/bottom margin */
+  }
+
+  .get-in-touch-title {
+    width: 90%; /* Reduced width to ensure proper padding */
+    max-width: 90%;
+    font-size: 18px; /* Smaller text */
+    line-height: 24px; /* Tighter line height */
+    margin-top: 25px; /* Adjusted for smaller container */
+    margin-bottom: 8px;
+  }
+
+  .get-in-touch-btn {
+    width: 90px; /* Smaller button */
+    height: 34px; /* Smaller button */
+    font-size: 12px; /* Smaller text */
+    line-height: 15px;
+    margin-top: 8px;
+  }
+}

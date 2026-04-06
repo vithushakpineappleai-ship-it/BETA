@@ -1,0 +1,827 @@
+﻿/* =========================================================
+   TECH STACK (Reference Design – Fully Responsive)
+   ========================================================= */
+
+/* Import Source Sans Pro font */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap');
+
+:root {
+  --card-bg: #343B4F;
+  --page-bg: #071028;
+  --input-bg: rgba(0,0,0,0.12);
+  --muted: rgba(255,255,255,0.6);
+  --green: #8CF21A;
+  --sidebar-width: clamp(200px, 20vw, 250px);
+  --container-padding: clamp(20px, 2.5vw, 32px);
+  --form-gap: clamp(20px, 3vw, 33px);
+  --input-height: clamp(40px, 5vw, 42px);
+  --font-base: clamp(13px, 1.2vw, 15px);
+}
+
+/* Main container & title */
+.tech-stack-section {
+  display: flex;
+  flex-direction: column;
+  margin-left: 205px;
+  margin-top: -18px;
+  padding: 18px 22px;
+  width: calc(100% - var(--sidebar-width));
+  max-width: 1900px;
+  transition: margin-left 0.3s ease, width 0.3s ease, margin-top 0.3s ease;
+  min-height: calc(100vh - 91px);
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #E7EEF9;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--container-padding);
+  transition: filter 0.3s ease;
+}
+
+.tech-stack-section.blurred {
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+/* -------------------- Heading -------------------- */
+.tech-stack-section .tech-stack-wrapper {
+  font-family: "Source Sans Pro", sans-serif;
+  color: #e5e7eb;
+}
+
+.tech-stack-section .tech-stack-heading {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+/* =========================================================
+   FORM CONTAINER
+   ========================================================= */
+.ts-form {
+  background: #0b1739;
+  border: 0.6px solid #343B4F;
+  box-shadow: 0px 2px 10px rgba(11, 22, 44, 0.05);
+  border-radius: 8px;
+  padding: var(--container-padding);
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Form rows */
+.ts-row-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.ts-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ts-label {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  padding-left: 6px;
+}
+
+.tech-stack-section .category-tag {
+  font-size: 14px;
+  font-weight: 500;
+  color: #ccc;
+}
+
+/* =========================================================
+   INPUT + SELECT FIELDS
+   ========================================================= */
+.ts-input {
+  width: 100%;
+  max-width: 320px;
+  height: 44px;
+  background: #081028;
+  border-radius: 6px;
+  /* Secondary Colors/Color 4 */
+  border: 0.6px solid #343B4F;
+  /* General/Shadow 01 */
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+  padding: 10px 14px;
+  color: #AEB9E1;
+  outline: none;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: var(--font-base);
+  line-height: 19px;
+}
+
+/* ✅ Clean white focus (no blinking color) */
+.tech-stack-section .tech-input:focus {
+  border-color: #ffffff;
+  outline: none;
+}
+
+/* Remove default arrow */
+.tech-stack-section select.tech-input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #0f172a;
+}
+
+/* =========================================================
+   UPLOAD FIELD (JPG/PNG only)
+   ========================================================= */
+.file-wrap {
+  width: 100%;
+  max-width: 320px;
+  position: relative;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  /* Secondary Colors/Color 4 */
+  border: 0.6px solid #343B4F;
+  /* General/Shadow 01 */
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+  background: #081028;
+  padding: 6px 10px;
+  color: #AEB9E1;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: var(--font-base);
+  line-height: 19px;
+  cursor: pointer;
+}
+
+.tech-stack-section .upload-box:hover,
+.tech-stack-section .upload-box:focus-within {
+  border-color: #ffffff;
+  transform: scale(1.01);
+}
+
+.tech-stack-section .upload-placeholder {
+  font-size: 14px;
+  color: #9ca3af;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tech-stack-section .upload-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* =========================================================
+   DIVIDER + BUTTONS
+   ========================================================= */
+.ts-hr {
+  width: 100%;
+  height: 0px;
+  border-top: 0.6px solid #343B4F;
+  margin: 17px 0;
+  /* Fully responsive to container scaling at all zoom levels */
+  position: relative;
+  left: 0;
+  top: 0;
+}
+
+.ts-form .ts-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: 8px;
+  gap: 12px;
+  margin-top: 13px;
+  width: 100%;
+  margin-left: 0;
+  box-sizing: border-box;
+  min-width: 0; /* Prevent flex item from overflowing */
+}
+
+/* =========================================================
+   FORM ACTIONS ALIGNMENT FIX
+   ========================================================= */
+
+/* Specific targeting for summit button */
+.ts-actions .summit-button,
+.ts-actions button {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+/* Ensure form actions align properly with the right edge */
+.ts-form {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* =========================================================
+   TABLE SECTION
+   ========================================================= */
+.ts-list-box {
+  background: #0B1739;
+  border: 0.6px solid #343B4F;
+  box-shadow: 0px 2px 10px rgba(11, 22, 44, 0.05);
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  margin-top: 24px;
+}
+
+.ts-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  border-bottom: 0.6px solid #343B4F;
+}
+
+.ts-list-title {
+  margin: 0;
+  font-size: 16px;
+  color: #EAF2FF;
+  font-weight: 700;
+}
+
+.ts-list-meta {
+  color: #EAF2FF;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.ts-range {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.ts-muted {
+  color: var(--muted);
+}
+
+.ts-table-head {
+  display: grid;
+  grid-template-columns: 220px 200px 1fr 120px;
+  padding: 14px 22px;
+  border-bottom: 1px solid rgba(255,255,255,0.02);
+  color: rgba(255,255,255,0.75);
+  font-weight: 600;
+  font-size: 14px;
+  align-items: center;
+}
+
+.ts-table-head > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ts-table-head > div:last-child {
+  justify-content: flex-end;
+}
+
+.ts-sort-icon {
+  width: 32px;
+  height: 32px;
+  opacity: 0.6;
+}
+
+.ts-table {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+}
+
+.ts-table-row {
+  display: grid;
+  grid-template-columns: 220px 200px 1fr 120px;
+  gap: 12px;
+  padding: 9px 0;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 15px;
+  color: #AEB9E1;
+  transition: background 0.3s ease;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+.ts-table-row.alt-row {
+  background: #0A1330;
+  width: calc(100% + 36px);
+  margin-left: -18px;
+  margin-right: -18px;
+  padding: 9px 18px;
+}
+
+.ts-cell-name {
+  flex: 1 0 30%;
+  min-width: 114px;
+  display: flex;
+  align-items: center;
+  padding: 0 9px;
+}
+
+.ts-name-role {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ts-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(11,23,57,0.6), rgba(3,10,28,0.6));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+.ts-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ts-initials {
+  font-weight: 700;
+  color: #8CF21A;
+  font-size: 14px;
+}
+
+.ts-item-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ts-name {
+  color: #EAF2FF;
+  font-weight: 600;
+}
+
+.ts-cell-category {
+  flex: 1 0 40%;
+  min-width: 159px;
+  padding: 0 9px;
+}
+
+.ts-cell-action {
+  flex: 1 0 30%;
+  min-width: 45px;
+  padding: 0 9px;
+  display: flex;
+  justify-content: right;
+}
+
+.ts-actions-cell {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.ts-action-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.ts-action-btn img {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+}
+
+.ts-action-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.85;
+}
+
+.ts-empty {
+  padding: 18px;
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+}
+
+.tech-stack-section .services-table th {
+  color: #9ca3af;
+  font-weight: 600;
+  background: rgba(15, 23, 42, 0.6);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.tech-stack-section .services-table tbody tr:hover {
+  background: #112349;
+  transition: background 0.2s ease;
+}
+
+/* Align Action Column Right */
+.tech-stack-section .services-table th:last-child,
+.tech-stack-section .services-table td:last-child {
+  text-align: right !important;
+  width: 140px;
+}
+
+.tech-stack-section .service-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tech-stack-section .tech-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* =========================================================
+   ACTION BUTTONS
+   ========================================================= */
+.tech-stack-section .action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  align-items: center;
+}
+
+.tech-stack-section .icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.tech-stack-section .action-icon {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.tech-stack-section .icon-btn:hover .action-icon {
+  transform: scale(1.15);
+  opacity: 0.9;
+}
+
+/* =========================================================
+   VALIDATION STYLES
+   ========================================================= */
+.input-error,
+.upload-error {
+  border: 1px solid #f44336 !important;
+  background-color: rgba(244, 67, 54, 0.08);
+}
+
+.upload-box.upload-error {
+  border: 1px dashed #f44336;
+}
+
+.error-text {
+  color: #f87171;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+/* =========================================================
+   EDIT MODAL (Consistent with ERP Theme)
+   ========================================================= */
+/* ────────────────────────────────────────────────
+   EDIT MODAL – Centered, Figma-style
+──────────────────────────────────────────────── */
+
+.ts-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 10, 28, 0.82);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  z-index: 1200;
+}
+
+.ts-modal-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ts-modal-content {
+  background: #0b1739;
+  border: 1px solid #343b4f;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 520px;
+  padding: 24px 28px 32px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  position: relative;
+  color: #e2e8f0;
+  filter: none !important;
+}
+
+.ts-modal-overlay.show .ts-modal-content {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Close button (×) – top right */
+.ts-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: #a0aec0;
+  font-size: 28px;
+  font-weight: 300;
+  cursor: pointer;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.ts-modal-close:hover {
+  color: #ffffff;
+}
+
+/* Modal form rows */
+.ts-modal-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.ts-modal-label {
+  width: 100px;
+  font-weight: 500;
+  color: #d1d5db;
+  flex-shrink: 0;
+}
+
+.ts-modal-input,
+.ts-modal-select {
+  flex: 1;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #e5e7eb;
+  padding: 12px 16px;
+  height: 48px;
+  font-size: 15px;
+}
+
+.ts-modal-input:focus,
+.ts-modal-select:focus {
+  border-color: #8cf21a;
+  outline: none;
+}
+
+/* File upload in modal */
+.ts-file-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.ts-file-placeholder {
+  flex: 1;
+  color: #9ca3af;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ts-upload-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Actions */
+.ts-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.main-content.blurred {
+  filter: blur(4px);
+  pointer-events: none;
+  transition: filter 0.3s ease;
+}
+
+/* Blur the entire page (sidebar + content) when modal/delete is open */
+.page-wrapper.blurred {
+  filter: blur(4px);              /* adjust blur strength: 3px–6px */
+  pointer-events: none;           /* prevent clicks on blurred content */
+  transition: filter 0.3s ease;
+}
+
+/* Ensure modal & popups stay sharp */
+.ts-modal-overlay,
+.popup-success,
+.popup-delete,
+.popup-confirm {
+  filter: none !important;
+}
+
+/* Optional: stronger blur */
+.page-wrapper.blurred {
+  filter: blur(5px) brightness(0.8); /* darker + blur for better contrast */
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+/* Zoom Level Responsiveness: Handle various zoom levels properly */
+/* For 125%+ zoom on desktop resolutions */
+@media (max-width: 1200px) and (min-resolution: 1.25dppx) {
+  .tech-stack-section {
+    margin-left: 227px;
+    width: calc(100% - 227px);
+    padding-right: 10px;
+  }
+
+  .ts-row-top {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+
+  .ts-row-top > .ts-field:nth-child(-n+3) {
+    width: 320px;
+    min-width: 320px;
+    flex: 0 0 320px;
+  }
+
+  .ts-list-box {
+    width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .main-content {
+    padding: clamp(20px, 3vw, 28px);
+  }
+}
+
+/* Standard zoom responsiveness for tablet devices */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .tech-stack-section {
+    margin-left: 227px;
+    width: calc(100% - 227px);
+    padding-right: 10px;
+  }
+
+  .ts-row-top {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+
+  .ts-row-top > .ts-field:nth-child(-n+3) {
+    width: 320px;
+    min-width: 320px;
+    flex: 0 0 320px;
+  }
+
+  .ts-list-box {
+    width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .main-content {
+    padding: clamp(20px, 3vw, 28px);
+  }
+}
+
+/* Tablet devices */
+@media (max-width: 1024px) {
+  .tech-stack-section .main-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+  }
+  .tech-stack-section .big-container,
+  .tech-stack-section .second-container {
+    max-width: 95%;
+  }
+}
+
+/* ---------- Mobile Landscape ---------- */
+@media (max-width: 768px) {
+  .tech-stack-section .main-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 16px;
+  }
+
+  .tech-stack-section .form-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .tech-stack-section .upload-box,
+  .tech-stack-section .tech-input {
+    width: 100%;
+  }
+
+  .tech-stack-section .big-container,
+  .tech-stack-section .second-container {
+    padding: 18px;
+  }
+
+  .tech-stack-section .services-table {
+    min-width: 500px;
+    font-size: 13px;
+  }
+
+  .edit-modal {
+    width: 90%;
+    padding: 22px;
+  }
+
+  .edit-actions button {
+    width: 100%;
+  }
+
+  .tech-stack-section .services-table th:last-child,
+  .tech-stack-section .services-table td:last-child {
+    text-align: center !important;
+  }
+}
+
+/* ---------- Mobile Portrait ---------- */
+@media (max-width: 480px) {
+  .tech-stack-section .tech-stack-heading {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .tech-stack-section .big-container {
+    padding: 14px;
+  }
+
+  .tech-stack-section .upload-box {
+    width: 100%;
+    padding: 8px 10px;
+  }
+
+  .tech-stack-section .table-heading {
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .edit-modal {
+    width: 95%;
+    padding: 16px;
+  }
+
+  .edit-actions button {
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+
+  .tech-stack-section .form-actions {
+    justify-content: center;
+    padding-right: 0;
+  }
+}

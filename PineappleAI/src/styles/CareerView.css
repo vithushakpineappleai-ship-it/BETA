@@ -1,0 +1,1457 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Source+Sans+Pro:wght@400;600;700&display=swap');
+
+/* =============================== */
+/* Global Career Page Container    */
+/* =============================== */
+.career-page {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  box-sizing: border-box;
+   padding-top: 80px;
+}
+
+.career-view-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 80px 50px;
+  max-width: 1350px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+/* Job Title */
+.career-job-title {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 42px;
+  color: #1A1A1A;
+  margin-top: 80px;
+  text-align: left;
+}
+
+/* Responsive - Job Title */
+@media screen and (max-width: 1199px) {
+  .career-job-title { font-size: 28px; line-height: 34px; text-align: center; }
+}
+@media screen and (max-width: 767px) {
+  .career-job-title { font-size: 24px; line-height: 30px; }
+}
+@media screen and (max-width: 480px) {
+  .career-job-title { font-size: 20px; line-height: 26px; }
+}
+
+/* Job Tags / Info Container */
+.career-info-tags {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  padding: 0 20px;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+/* Individual Info Tag */
+.career-info-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #03962B;
+  border: 2px solid #03962B;
+  box-sizing: border-box;
+}
+
+/* Icon inside tag */
+.career-info-tag .tag-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  display: inline-block;
+}
+
+/* Responsive - Job Tags */
+@media screen and (max-width: 1199px) {
+  .career-info-tags {
+    justify-content: center;
+    margin-top: 20px;
+    padding: 0 16px;
+  }
+  .career-info-tag {
+    font-size: 14px;
+    line-height: 18px;
+    padding: 6px 12px;
+  }
+  .career-info-tag .tag-icon {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+/* Mobile: single row, centered, scrollable if needed */
+@media screen and (max-width: 767px) {
+  .career-info-tags {
+    flex-wrap: nowrap;
+    gap: 8px;
+    justify-content: center;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    padding: 0 12px 6px;
+  }
+  .career-info-tag {
+    font-size: 14px;
+    line-height: 18px;
+    padding: 6px 12px;
+    flex-shrink: 0;
+  }
+  .career-info-tag .tag-icon {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .career-info-tags {
+    padding: 0 10px 6px;
+    gap: 6px;
+  }
+  .career-info-tag {
+    font-size: 13px;
+    line-height: 16px;
+    padding: 5px 10px;
+  }
+  .career-info-tag .tag-icon {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* Wrapper to center only the cards */
+.career-cards-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* =============================== */
+/* Career Section Card Container   */
+/* =============================== */
+.career-section-card {
+  background: #fff;
+  border: 1px solid #D9D9D9;
+  border-radius: 25px;
+  box-shadow: 0px 1px 4px rgba(0,0,0,0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 1500px;
+  padding: 32px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.career-section-card:hover {
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
+
+/* Header Row: Icon + Title */
+.career-section-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Section Icon */
+.section-icon {
+  width: 36px;
+  height: 36px;
+  background: #52BD77;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.16);
+  flex-shrink: 0;
+}
+
+/* Inner icon image */
+.icon-inner {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* Section Title */
+.section-title {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 30px;
+  color: #1A1A1A;
+  margin: 0;
+}
+
+/* Section Text */
+.section-text {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 35px;
+  color: #1A1A1A;
+  text-align: justify;
+  margin: 0;
+}
+
+/* List styling */
+.section-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0 0;
+}
+
+.section-list li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.custom-bullet {
+  font-size: 22px;
+  color: #1A1A1A;
+  line-height: 1;
+  margin-right: 12px;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.bullet-text {
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* =============================== */
+/* Responsive Adjustments */
+/* =============================== */
+
+/* Desktop / Large screens */
+@media screen and (min-width: 1200px) {
+  .career-section-card {
+    padding: 48px 32px 32px 32px;
+  }
+  .career-section-card .section-icon { width: 48px; height: 48px; }
+  .career-section-card .section-icon .icon-inner { width: 24px; height: 24px; }
+  .career-section-card .section-title { font-size: 24px; line-height: 30px; }
+  .career-section-card .section-text { font-size: 20px; line-height: 35px; }
+}
+
+/* Tablets / Small Laptops */
+@media screen and (max-width: 1199px) {
+  .career-section-card { padding: 40px 24px 24px 24px; max-width: 95%; }
+  .career-section-card .section-icon { width: 50px; height: 50px; }
+  .career-section-card .section-icon .icon-inner { width: 26px; height: 26px; }
+  .career-section-card .section-title { font-size: 22px; line-height: 28px; }
+  .career-section-card .section-text { font-size: 18px; line-height: 28px; }
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  .career-view-container {
+    padding: 40px 15px;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .career-section-card { 
+    padding: 28px 18px 20px 18px;  
+    max-width: 95%;
+    width: 95%;
+    margin: 0 auto;
+    gap: 12px; 
+  }
+
+  .career-section-card .section-icon { width: 48px; height: 48px; }
+  .career-section-card .section-icon .icon-inner { width: 22px; height: 22px; }
+  .career-section-card .section-title { font-size: 20px; }
+  .career-section-card .section-text { font-size: 16px; line-height: 26px; }
+}
+
+/* Very Small Devices */
+@media screen and (max-width: 480px) {
+  .career-section-card { padding: 24px 12px 16px 12px; max-width: 95%; gap: 10px; }
+  .career-section-card .section-title { font-size: 18px; line-height: 24px; }
+  .career-section-card .section-text { font-size: 14px; line-height: 22px; }
+}
+
+/* =============================== */
+/* Outer container for Career Form */
+/* =============================== */
+.career-form-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 80px auto;
+  padding: 40px 50px;
+  background: #FFFFFF;
+  border: 1px solid #D9D9D9;
+  border-radius: 25px;
+  box-shadow: 0px 1px 4px rgba(0,0,0,0.16);
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+/* Title: Apply to this role */
+.career-form-title {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 40px;
+  color: #1A1A1A;
+  margin-bottom: 50px;
+  text-align: left;
+  margin-top: -10px;
+}
+
+/* Align title with input fields only on desktop */
+@media screen and (min-width: 768px) {
+  .career-form-title {
+    padding-left: 50px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .career-form-title {
+    text-align: center;
+    padding-left: 0;
+    margin-bottom: 35px;
+  }
+}
+
+/* =============================== */
+/* Form groups / input fields      */
+/* =============================== */
+.career-form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 120px;
+  margin-bottom: 25px;
+  justify-content: space-between;
+  padding-left: 50px;
+  padding-right: 50px;
+  box-sizing: border-box;
+}
+
+.input-wrapper {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  max-width: 500px;
+}
+
+/* Input and select fields */
+.career-form-input,
+.career-form-select {
+  width: 100%;
+  height: 48px;
+  padding: 10px 15px;
+  background: white;
+  border: 2px solid #e1e1e1;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #333;
+  box-sizing: border-box;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Focus effect - neutral grey, consistent with Contact page */
+.career-form-input:focus,
+.career-form-select:focus {
+  border-color: #03962B;
+  box-shadow: 0 0 0 3px rgba(3, 150, 43, 0.2);
+  outline: none;
+  background: #fff;
+}
+
+/* Green checkmark for valid fields */
+.valid-check {
+  position: absolute;
+  right: 12px;
+  top: 32px;
+  width: 20px;
+  height: 20px;
+  background: #52c41a;
+  border-radius: 50%;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 20px;
+  box-shadow: 0 2px 4px rgba(82, 196, 26, 0.3);
+  z-index: 1; /* Default z-index for valid checks */
+}
+
+/* Language selection checkmark */
+.language-selection-container .valid-check {
+  position: absolute;
+  left: calc(100% + 2px); /* 2px gap after last checkbox */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: #03962B;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 16px;
+  background: none;
+}
+
+/* Animations */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}
+
+/* Invalid field styling */
+.career-form-input.invalid-field,
+.career-form-select.invalid-field {
+  border-color: #ff4d4f !important;
+  box-shadow: 0 0 0 3px rgba(255, 77, 79, 0.2) !important;
+  background: #fff7f7;
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Drag-over styling for resume upload */
+.resume-upload.drag-over {
+  border-color: #03962B;
+  background: rgba(3, 150, 43, 0.1);
+  box-shadow: 0 0 0 2px rgba(3, 150, 43, 0.3);
+}
+
+/* Resume upload checkmark (top-right corner) */
+.resume-upload .valid-check {
+  top: 12px;
+  right: 12px;
+  z-index: 1; /* Ensure it's below the remove button */
+}
+
+/* Resume uploaded card style */
+.resume-uploaded-card {
+  background: #F8F9FA;
+  border: 1px solid #D9D9D9;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  min-width: 360px; /* 3 times the original width (120px) */
+  width: 360px; /* Fixed width */
+  flex: 0 0 auto; /* Don't grow or shrink */
+  min-height: 60px; /* Doubled from 30px to 60px */
+  height: 60px; /* Fixed height */
+  margin: 0 auto; /* Center horizontally */
+}
+
+.resume-uploaded-card-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  padding: 8px 6px; /* Increased vertical padding to use more of the larger height */
+  height: 100%;
+}
+
+.file-icon {
+  font-size: 18px; /* Increased to fit larger card */
+  flex-shrink: 0;
+}
+
+.file-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px; /* Increased gap for better readability in larger card */
+  min-width: 0; /* Allow text truncation */
+}
+
+.file-name {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 14px; /* Increased font size for larger card */
+  color: #1A1A1A;
+  word-break: break-word;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-size {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 12px; /* Increased font size for larger card */
+  color: #666666;
+}
+
+.remove-file-btn-card {
+  background: #FF4444;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  flex-shrink: 0;
+  position: relative;
+  top: 0;
+  right: 0;
+  transform: none;
+  z-index: 2;
+}
+
+.remove-file-btn-card:hover {
+  background: #CC0000;
+}
+
+/* Form error message */
+.form-error-message {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 16px;
+  color: #ff4d4f;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+  padding: 12px 16px;
+  background: #fff7f7;
+  border-radius: 10px;
+  border-left: 5px solid #ff4d4f;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Error message under field */
+.error-message {
+  font-size: 14px;
+  color: #ff4d4f;
+  margin-top: 8px;
+  display: block;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 500;
+  padding: 8px 12px;
+  background: #fff7f7;
+  border-radius: 8px;
+  border-left: 4px solid #ff4d4f;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Invalid label styling for Language Selection */
+.invalid-label .required-star {
+  color: #ff4d4f !important;
+  font-weight: bold;
+}
+
+/* Add asterisk to required labels */
+.label-required::after {
+  content: " *";
+  color: #D93025;
+  font-weight: 600;
+}
+
+/* LinkedIn field specific */
+.career-form-row input.linkedin-input {
+  flex: 1;
+  max-width: 500px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Dropdown select styling */
+.career-form-select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: #FFFFFF;
+  background-size: 12px;
+  cursor: pointer;
+}
+
+/* =============================== */
+/* Language selection checkboxes   */
+/* =============================== */
+.language-selection-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  position: relative; /* For absolute positioning of valid-check */
+}
+
+.language-selection-label {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  color: #1A1A1A;
+  margin-bottom: 8px;
+  text-align: left;
+  padding-left: 0;
+}
+
+.language-selection-label.label-required::after {
+  content: " *";
+  color: #D93025;
+  font-weight: 600;
+}
+
+.language-selection {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+  position: relative;
+}
+
+.language-selection label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 16px;
+  color: #1A1A1A;
+  cursor: pointer;
+}
+
+/* Custom checkbox styling */
+.language-selection input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #D9D9D9;
+  border-radius: 2px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Invalid checkbox styling */
+.language-selection input[type="checkbox"].invalid-checkbox {
+  border-color: #ff4d4f;
+  background-color: rgba(255, 77, 79, 0.1);
+  box-shadow: 0 0 0 2px rgba(255, 77, 79, 0.2);
+}
+
+/* Checked state */
+.language-selection input[type="checkbox"]:checked {
+  background-color: #03962B;
+  border-color: #03962B;
+}
+
+/* Checkmark icon */
+.language-selection input[type="checkbox"]:checked::after {
+  content: "✔";
+  color: #ffffff;
+  font-size: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* =============================== */
+/* Resume upload area               */
+/* =============================== */
+.resume-upload-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px;
+  padding-left: 50px;
+  padding-right: 50px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.resume-upload-heading.label-required::after {
+  content: " *";
+  color: #D93025;
+  font-weight: 600;
+}
+
+.resume-upload-heading {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  color: #1A1A1A;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.resume-upload {
+  width: 100%;
+  min-height: 180px;
+  background: #FAFAFA;
+  border: 1px solid #D9D9D9;
+  border-radius: 10px;
+  box-shadow: 0px 1px 4px rgba(0,0,0,0.16);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+  position: relative;
+  transition: border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resume-upload.has-files {
+  justify-content: flex-start;
+  align-items: stretch;
+  text-align: left;
+  padding: 20px;
+  min-height: 120px; /* Increased to accommodate larger card with proper spacing */
+}
+
+.resume-upload.invalid-field {
+  border-color: #ff4d4f !important;
+  box-shadow: 0 0 0 3px rgba(255, 77, 79, 0.2) !important;
+  background: #fff7f7;
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Validation checkmark for the entire upload area */
+.valid-check-area {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 24px;
+  height: 24px;
+  background: #52c41a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+/* Upload icon */
+.resume-upload .upload-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 15px;
+  object-fit: contain;
+}
+
+.resume-upload label {
+  width: 100%;
+  cursor: pointer;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #555555;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.resume-upload .upload-subtext {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #03962B;
+}
+
+/* =============================== */
+/* Submit button                    */
+/* =============================== */
+.career-form-submit {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: 72px;
+  margin: 30px auto 0;
+  background: #03962B;
+  border-radius: 50px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.career-form-submit:hover {
+  background: #028a27;
+}
+
+/* =============================== */
+/* Responsive Adjustments           */
+/* =============================== */
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .career-form-container {
+    padding: 35px 30px;
+  }
+
+  .career-form-row {
+    gap: 60px;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  .career-form-title {
+    padding-left: 30px;
+    font-size: 28px;
+  }
+
+  .valid-check {
+    width: 14px;
+    height: 14px;
+    top: 30px;
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .language-selection-container .valid-check {
+    left: calc(100% + 2px); /* 2px gap after last checkbox */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 14px;
+    height: 14px;
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .resume-upload .valid-check {
+    top: 10px;
+    right: 10px;
+    z-index: 1; /* Ensure it's below the remove button */
+  }
+  
+  .uploaded-files-container {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 8px;
+  }
+  
+  .resume-uploaded-card {
+    min-height: 38px;
+  }
+  
+  .valid-check-area {
+    top: 15px;
+    right: 15px;
+    width: 22px;
+    height: 22px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  .career-form-container {
+    padding: 25px 20px;
+    margin: 40px auto;
+  }
+
+  .career-form-row {
+    flex-direction: column;
+    gap: 25px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .resume-upload-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .career-form-input,
+  .career-form-select {
+    font-size: 15px;
+    height: 44px;
+  }
+
+  .career-form-submit {
+    width: 100%;
+    height: 64px;
+    font-size: 20px;
+    margin-top: 20px;
+  }
+
+  .resume-upload label {
+    font-size: 18px;
+  }
+  
+  .resume-upload.has-files {
+    padding: 12px;
+  }
+
+  .valid-check {
+    width: 14px;
+    height: 14px;
+    top: 28px;
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .language-selection-container .valid-check {
+    left: 24px; /* After first checkbox */
+    top: calc(100% + 8px); /* Below checkboxes with 8px gap */
+    transform: none;
+    width: 14px;
+    height: 14px;
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .resume-upload .valid-check {
+    top: 8px;
+    right: 8px;
+  }
+
+  .uploaded-files-container {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 6px;
+  }
+
+  .resume-uploaded-card {
+    min-height: 35px;
+  }
+
+  .resume-uploaded-card-content {
+    padding: 5px;
+    gap: 5px;
+  }
+
+  .file-name {
+    font-size: 11px;
+  }
+
+  .file-size {
+    font-size: 9px;
+  }
+
+  .remove-file-btn-card {
+    width: 15px;
+    height: 15px;
+    font-size: 8px;
+  }
+  
+  .add-more-files-card {
+    padding: 5px;
+    font-size: 11px;
+    min-height: 35px;
+  }
+  
+  .valid-check-area {
+    top: 12px;
+    right: 12px;
+    width: 20px;
+    height: 20px;
+    font-size: 14px;
+  }
+
+  .language-selection {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.required-star {
+  color: red;
+  margin-left: 2px;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}
+
+.invalid-field {
+  border: 2px solid #ff4d4f !important;
+  animation: shake 0.5s ease-in-out;
+}
+
+.valid-field {
+  border: 2px solid #52c41a !important;
+  box-shadow: 0 0 0 3px rgba(82, 196, 26, 0.2) !important;
+  background: #f6ffed;
+}
+
+/* Tablet adjustments (768px - 1024px) */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .career-form-container {
+    padding: 30px 40px;
+    max-width: 1000px;
+  }
+  .career-form-row {
+    gap: 40px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .career-form-input,
+  .career-form-select,
+  .career-form-row input.linkedin-input {
+    min-width: 200px;
+    max-width: 100%;
+  }
+  .resume-upload-container {
+    padding-left: 0;
+    padding-right: 0;
+    width: 100%;
+  }
+  .language-selection {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+/* General smaller desktop adjustments */
+@media screen and (max-width: 1024px) {
+  .career-form-container {
+    padding: 30px 20px;
+  }
+  .resume-upload-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  .career-form-container {
+    margin: 60px auto;
+    padding: 25px 18px;
+    width: 92%;
+  }
+  .career-form-row {
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .input-wrapper {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .career-form-input,
+  .career-form-select,
+  .career-form-row input.linkedin-input {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .phone-input-container {
+    width: 100%;
+  }
+  .phone-input-wrapper {
+    width: 100%;
+    min-width: 0;
+  }
+  .career-form-submit {
+    width: 100%;
+    max-width: 100%;
+  }
+  .language-selection {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .resume-upload-container {
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .resume-upload {
+    width: 100%;
+  }
+  .resume-upload .upload-icon {
+    margin-bottom: 10px;
+    width: 40px;
+    height: 40px;
+  }
+  .resume-upload label {
+    font-size: 18px;
+  }
+  .resume-upload .upload-subtext {
+    font-size: 12px;
+  }
+  .resume-upload-heading {
+    font-size: 16px;
+    margin-bottom: 8px;
+    text-align: left;
+  }
+}
+
+/* Very small mobile devices like iPhone SE */
+@media screen and (max-width: 375px) {
+  .career-form-container {
+    padding: 20px 12px;
+  }
+  
+  .input-wrapper {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  
+  .career-form-input,
+  .career-form-select {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    font-size: 14px; /* Slightly smaller font to accommodate text */
+  }
+  
+  .phone-input-container {
+    width: 100%;
+  }
+  
+  .phone-input-wrapper {
+    width: 100%;
+    min-width: 0;
+  }
+  
+  .form-label {
+    font-size: 14px;
+  }
+}
+
+/* =============================== */
+/* Success Modal Overlay & Styles  */
+/* =============================== */
+.success-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #1A1A1A80;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.success-modal {
+  position: relative;
+  width: 975px;
+  max-width: 90%;
+  background: #FFFFFF;
+  box-shadow: 0px 1px 4px 1px rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  padding: 60px 40px 40px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Success icon container with green circle */
+.success-icon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  background: #03962B;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* PNG check inside green circle */
+.success-icon img {
+  width: 60%;
+  height: 60%;
+  object-fit: contain;
+}
+
+.success-title {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 45px;
+  color: #1A1A1A;
+  margin-bottom: 20px;
+}
+
+.success-text {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 30px;
+  color: #555555;
+  margin-bottom: 40px;
+}
+
+.success-btn {
+  padding: 12px 30px;
+  background: #03962B;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 30px;
+  cursor: pointer;
+  min-width: 200px;
+  text-align: center;
+}
+
+.success-btn:hover {
+  background: #028a27;
+}
+
+/* Responsive adjustments for modal */
+@media screen and (max-width: 1024px) {
+  .success-modal {
+    padding: 50px 30px 30px;
+  }
+  .success-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  .success-text {
+    font-size: 20px;
+    line-height: 26px;
+  }
+  .success-btn {
+    font-size: 20px;
+    min-width: 180px;
+    height: 50px;
+  }
+  .success-icon {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .success-modal {
+    width: 95%;
+    padding: 40px 20px 30px;
+  }
+  .success-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .success-text {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .success-btn {
+    font-size: 18px;
+    min-width: 160px;
+    height: 45px;
+  }
+  .success-icon {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/* ============================= */
+/* Custom Searchable Dropdown     */
+/* ============================= */
+.custom-dropdown {
+  position: relative;
+  width: 100%;
+  min-height: 50px;
+  border: 1px solid #D9D9D9;
+  border-radius: 10px;
+  background: #FFFFFF;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.custom-dropdown.invalid-field {
+  border-color: #ff4d4f;
+  box-shadow: 0 0 0 3px rgba(255, 77, 79, 0.2);
+  background: #fff7f7;
+  animation: shake 0.5s ease-in-out;
+}
+
+.custom-dropdown.valid-field {
+  border-color: #52c41a;
+  box-shadow: 0 0 0 3px rgba(82, 196, 26, 0.2);
+  background: #f6ffed;
+}
+
+.dropdown-selected {
+  padding: 15px;
+  cursor: pointer;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 16px;
+  color: #1A1A1A;
+  display: none;
+}
+
+.dropdown-input {
+  width: 100%;
+  height: 50px;
+  padding: 15px;
+  border: none;
+  outline: none;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 16px;
+  color: #1A1A1A;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.dropdown-input::placeholder {
+  color: #8C8C8C;
+}
+
+.dropdown-options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  border: 1px solid #D9D9D9;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-option {
+  padding: 12px 15px;
+  cursor: pointer;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 16px;
+  color: #1A1A1A;
+  border-bottom: 1px solid #F0F0F0;
+  transition: background 0.2s ease;
+}
+
+.dropdown-option:last-child {
+  border-bottom: none;
+}
+
+.dropdown-option:hover {
+  background: #F5F5F5;
+}
+
+.dropdown-option.selected {
+  background: #E6F7FF;
+  font-weight: 600;
+}
+
+.dropdown-option.disabled {
+  color: #BFBFBF;
+  cursor: not-allowed;
+  background: #FAFAFA;
+}
+
+/* Hide selected display when input is active */
+.custom-dropdown.open .dropdown-selected {
+  display: none;
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 767px) {
+  .custom-dropdown {
+    min-height: 45px;
+  }
+  
+  .dropdown-input {
+    height: 45px;
+    padding: 12px;
+    font-size: 14px;
+  }
+  
+  .dropdown-option {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+}
+
+/* Adjust valid check position for custom dropdown */
+.custom-dropdown .valid-check {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background: #52c41a;
+  border-radius: 50%;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 20px;
+  box-shadow: 0 2px 4px rgba(82, 196, 26, 0.3);
+  z-index: 1;
+}
+
+/* Uploaded files container */
+.uploaded-files-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  flex-grow: 1;
+  margin-top: 6px;
+}
+
+/* Add more files button */
+.add-more-files-card {
+  background: #f0f0f0;
+  color: #03962B;
+  border: 2px dashed #03962B;
+  border-radius: 6px;
+  padding: 6px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+}
+
+.add-more-files-card:hover {
+  background: #e0e0e0;
+}
+
+/* Deprecated - replaced with custom searchable dropdown */
+.career-form-select {
+  display: none;
+}

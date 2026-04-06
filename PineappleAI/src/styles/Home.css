@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@600;800&family=Source+Sans+Pro:wght@400;600&display=swap');
+
+/* ============================= */
+/* Hero Section                 */ 
+/* ============================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 150px 80px 100px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-top: 80px;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 630px;
+}
+
+/* Title */
+.hero-title {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0;
+  color: #1A1A1A;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.hero-title .highlight {
+  display: block;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 800;
+  font-size: 96px;
+  line-height: 100%;
+  margin-top: 12px;
+  background: linear-gradient(92.76deg, #7EBE39 6.05%, #93F02F 68.09%, #3A581A 98.88%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  white-space: normal;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #555555;
+  margin: 30px 0 50px;
+  max-width: 630px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-primary {
+  width: 200px;
+  height: 56px;
+  border-radius: 37px;
+  background: #03962B;
+  color: #FFFFFF;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.btn-primary:hover { background: #027a23; }
+
+.btn-outline {
+  width: 200px;
+  height: 56px;
+  border-radius: 35px;
+  background: transparent;
+  border: 1px solid #03962B;
+  color: #03962B;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-outline:hover { background: #03962B; color: #fff; }
+
+/* Image box */
+.hero-image {
+  flex: 1;
+  width: 100%;
+  max-width: 756px;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: none; /* hide inactive slides */
+  position: relative; /* relative for mobile/tablet */
+}
+
+.hero-image img.active {
+  display: block; /* show only active slide */
+  opacity: 1;
+}
+
+/* ============================= */
+/* Hero Section - Responsive     */ 
+/* ============================= */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    padding: 140px 40px 60px;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-content { max-width: 100%; }
+  .hero-title { font-size: 48px; white-space: nowrap; }
+  .hero-title .highlight { font-size: 72px; margin-top: 8px; }
+  .hero-subtitle { font-size: 20px; margin-bottom: 40px; }
+
+  /* Center buttons horizontally */
+  .hero-buttons { justify-content: center; }
+
+  /* Show only one slide on tablet */
+  .hero-image { max-width: 600px; height: auto; position: relative; }
+  .hero-image img { position: relative; display: none; }
+  .hero-image img.active { display: block; }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 120px 20px 50px; gap: 30px; }
+  .hero-title { font-size: 36px; white-space: normal; }
+  .hero-title .highlight { font-size: 54px; }
+  .hero-subtitle { font-size: 18px; }
+  .btn-primary, .btn-outline { width: 180px; height: 50px; font-size: 18px; }
+  .hero-buttons { justify-content: center; }
+
+  .hero-image { max-width: 100%; height: auto; }
+  .hero-image img { position: relative; display: none; }
+  .hero-image img.active { display: block; }
+}
+
+@media (max-width: 480px) {
+  .hero { padding: 100px 15px 40px; gap: 20px; }
+  .hero-title { font-size: 28px; }
+  .hero-title .highlight { font-size: 40px; }
+  .hero-subtitle { font-size: 16px; }
+  .hero-buttons { flex-direction: column; gap: 12px; justify-content: center; }
+  .btn-primary, .btn-outline { width: 160px; height: 46px; font-size: 16px; margin: 0 auto; }
+
+  .hero-image { max-width: 100%; height: auto; }
+  .hero-image img { position: relative; display: none; }
+  .hero-image img.active { display: block; }
+}
+
+/* Very Small Screens (≤ 320px) */
+@media (max-width: 320px) {
+  .hero { padding: 80px 10px 30px; gap: 15px; }
+  .hero-content { max-width: 100%; }
+  .hero-title { font-size: 24px; white-space: normal; }
+  .hero-title .highlight { font-size: 32px; margin-top: 6px; }
+  .hero-subtitle { font-size: 14px; margin: 20px 0 30px; max-width: 100%; }
+  .hero-buttons { flex-direction: column; gap: 10px; }
+  .btn-primary, .btn-outline { width: 100%; max-width: 150px; height: 42px; font-size: 14px; margin: 0 auto; }
+  
+  .hero-image { max-width: 100%; height: auto; }
+  .hero-image img { position: relative; display: none; width: 100%; height: auto; }
+  .hero-image img.active { display: block; }
+}

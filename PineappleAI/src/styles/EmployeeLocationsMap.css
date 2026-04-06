@@ -1,0 +1,122 @@
+/* src/components/EmployeeLocationsMap.css */
+
+/* Parent wrapper - creates stacking context below header */
+.employee-locations-section {
+  position: relative;
+  z-index: 1; /* Ensure entire map section stays below header (z-index: 1000) */
+}
+
+.map-container {
+  height: 500px; /* Match parent container height from About.js */
+  width: 100%;
+  border-radius: 15px;
+  border: 2px solid #e9ecef;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.map-container .leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+  border-radius: 15px;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.control-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.control-btn:hover {
+  opacity: 0.9;
+}
+
+.control-btn {
+  background-color: #03962B;
+  color: #FFFFFF;
+}
+
+.reset-btn {
+  background-color: #e0e0e0;
+  color: #1A1A1A;
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 14px;
+  color: #555555;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-icon {
+  vertical-align: middle;
+}
+
+.country-icon,
+.district-icon,
+.zoom-icon {
+  display: inline-block;
+}
+
+.map-popup {
+  padding: 10px;
+  font-family: 'Source Sans Pro', sans-serif;
+  color: #1A1A1A;
+}
+
+.popup-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+}
+
+.popup-subtitle {
+  font-size: 12px;
+  margin: 0 0 5px 0;
+  color: #03962B;
+}
+
+.popup-text {
+  font-size: 12px;
+  margin: 0;
+  color: #555555;
+}
+
+.marker-icon {
+  transition: transform 0.2s ease;
+}
+
+.marker-icon:hover {
+  transform: scale(1.1);
+}
+
+.country-marker {
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.district-marker {
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}

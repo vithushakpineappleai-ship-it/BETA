@@ -1,0 +1,1063 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@700;900&family=Source+Sans+Pro:wght@400;600;700&display=swap");
+
+/* =============================== */
+/* Product Body Container           */
+/* =============================== */
+.product-body {
+  padding-top: 120px;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/* Title - Our Recent Products     */
+/* =============================== */
+.product-body .product-title {
+  width: 100%;
+  max-width: 477px;
+  margin: 0 auto 13px; /* small spacing below title for subtitle */
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  text-align: center;
+  color: #1a1a1a;
+  position: relative;
+}
+
+/* =============================== */
+/* Subtitle - Innovations we've brought to life */
+/* =============================== */
+.product-body .product-subtitle {
+  width: 100%;
+  max-width: 273px;
+  margin: 0 auto 50px; /* spacing below subtitle before product cards */
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  text-align: center;
+  color: #555555;
+  position: relative;
+}
+
+/* ============================= */
+/* Responsive Adjustments         */
+/* ============================= */
+
+/* Small tablets / large phones */
+@media (max-width: 1024px) {
+  .product-body .product-title {
+    font-size: 36px;
+    line-height: 44px;
+    margin-bottom: 8px; /* smaller spacing for subtitle */
+  }
+
+  .product-body .product-subtitle {
+    font-size: 18px;
+    line-height: 22px;
+    margin-bottom: 40px; /* spacing before cards */
+  }
+}
+
+/* =============================== */
+/* Mobile phones */
+@media (max-width: 767px) {
+  .product-body .product-title {
+    font-size: 28px;
+    line-height: 36px;
+    margin-top: 5px; /* spacing from top */
+    margin-bottom: -40px; /* spacing between title & subtitle */
+  }
+
+  .product-body .product-subtitle {
+    font-size: 16px;
+    line-height: 20px;
+    margin-bottom: 50px; /* spacing before product cards */
+  }
+
+  .product-body {
+    margin-top: 0; /* optional, container spacing handled by title */
+  }
+}
+
+/* =============================== */
+/* Product Cards Wrapper            */
+/* =============================== */
+.product-body .product-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/* Individual Product Card          */
+/* =============================== */
+.product-body .product-card {
+  display: flex;
+  flex-direction: row;
+  width: 90%;
+  max-width: 1232px;
+  border-radius: 10px;
+  overflow: hidden;
+  gap: 0;
+  box-sizing: border-box;
+  flex-wrap: wrap; /* ensures content doesn't overflow on smaller widths */
+}
+
+/* =============================== */
+/* Left Gray Panel - Case Study Image */
+/* =============================== */
+.product-body .case-study-image {
+  flex: 1;
+  min-width: 300px;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center; /* ✅ center mockups horizontally */
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px 0 0 10px;
+  box-sizing: border-box;
+  gap: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Mockups */
+.product-body .mockup {
+  width: auto;
+  max-height: 328px;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.product-body .mockup:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================= */
+/* Responsive Adjustments - Mockups */
+/* ============================= */
+
+/* Small tablets / large phones */
+@media (max-width: 1024px) {
+  .product-body .case-study-image {
+    justify-content: center; /* ✅ center mockups */
+    gap: 15px;
+  }
+
+  .product-body .mockup {
+    max-height: 250px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 767px) {
+  .product-body .case-study-image {
+    flex-direction: column; /* stack vertically */
+    align-items: center; /* center vertically */
+    justify-content: center; /* center vertically */
+    padding: 15px 10px;
+    border-radius: 10px 10px 0 0;
+    gap: 15px;
+    width: 100%;
+    height: auto;
+  }
+
+  .product-body .mockup {
+    width: 100%; /* make images span container width */
+    max-width: 250px; /* limit max width */
+    height: auto; /* maintain aspect ratio */
+    flex-shrink: 0;
+  }
+}
+
+/* =============================== */
+/* Right Card Wrapper               */
+/* =============================== */
+.product-body .card-wrapper {
+  flex: 1;
+  background: #fafafa;
+  border: 1px solid #d9d9d9;
+  border-left: none; /* remove left border */
+  border-radius: 0 30px 30px 0;
+  padding: 65px 30px 25px 30px; /* extra top padding added */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+  box-sizing: border-box;
+  position: relative;
+  max-width: calc(100% - 30px);
+  flex-shrink: 0; /* prevent shrinking */
+}
+
+/* =============================== */
+/* Product Name                     */
+/* =============================== */
+.product-body .product-name {
+  font-family: "Raleway", sans-serif;
+  font-weight: 900;
+  font-size: 32px;
+  line-height: 26px;
+  color: #03962b;
+  margin: 0 0 0 0; /* reduced spacing */
+  text-align: left;
+  transform: translateX(35px);
+  max-width: calc(95% - 50px);
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/* Highlight Text                   */
+/* =============================== */
+.product-body .product-highlight {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  color: #25d366;
+  margin: 0 0 1px 0; /* reduced spacing */
+  display: block;
+  transform: translateX(35px);
+  max-width: calc(100% - 50px);
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/* Product Description              */
+/* =============================== */
+.product-body .product-description {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #555555;
+  text-align: justify;
+  margin: 0 0 1px 0; /* slight spacing below */
+  transform: translateX(35px);
+  max-width: calc(100% - 50px);
+  box-sizing: border-box;
+}
+
+/* =============================== */
+/* Bottom Container (Buttons + Barcode) */
+/* =============================== */
+.product-body .card-bottom {
+  display: flex;
+  justify-content: flex-start; /* left-align initially */
+  align-items: flex-start; /* top-align so barcode and buttons are independent */
+  width: 100%;
+  margin-top: auto;
+  gap: 10px;
+  position: relative;
+  transform: translateX(35px);
+  max-width: calc(100% - 50px);
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+/* =============================== */
+/* Barcode / QR Code                */
+/* =============================== */
+.product-body .product-barcode {
+  height: 95px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  flex-shrink: 0;
+  display: block;
+  margin: 0;
+  position: relative;
+  margin-top: 55px; /* Desktop default, tweak if needed */
+}
+
+/* =============================== */
+/* App Buttons                      */
+/* =============================== */
+.product-body .app-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  flex-grow: 1;
+  margin: 0;
+  position: relative;
+  margin-top: 125px; /* Desktop default, tweak if needed */
+}
+
+.product-body .app-store,
+.product-body .google-play {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  text-decoration: none;
+  background: none;
+  padding: 0;
+  min-width: auto;
+  height: auto;
+  position: relative;
+}
+
+.product-body .app-store img,
+.product-body .google-play img {
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0;
+}
+
+.product-body .app-store:hover img,
+.product-body .google-play:hover img {
+  transform: scale(1.05);
+}
+
+/* ============================= */
+/* Responsive Adjustments         */
+/* ============================= */
+
+/* Desktop-only adjustments */
+@media (min-width: 1025px) {
+  .product-body .case-study-image {
+    margin-left: 15px;
+  }
+}
+
+/* Tablets / small laptops */
+@media (max-width: 1024px) {
+  .product-body .product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .product-body .case-study-image,
+  .product-body .card-wrapper {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    flex-shrink: 0;
+  }
+
+  .product-body .card-wrapper {
+    border-radius: 0 0 10px 10px;
+    padding: 40px 25px 20px;
+  }
+
+  .product-body .mockup {
+    max-height: 260px;
+    margin: 0;
+    flex-shrink: 1;
+    display: block;
+    object-fit: cover;
+  }
+
+  .product-body .product-title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .product-body .product-description {
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  /* Vertical adjustment for responsive tablet view */
+  .product-body .product-barcode {
+    height: 100px;
+    margin-top: 50px; /* adjust this value to move barcode up/down */
+  }
+
+  .product-body .app-buttons {
+    margin-top: 110px; /* adjust this value to match barcode level */
+    gap: 10px;
+  }
+
+  .product-body .app-store img,
+  .product-body .google-play img {
+    width: 100px;
+  }
+
+  .product-body .product-name,
+  .product-body .product-highlight,
+  .product-body .product-description,
+  .product-body .card-bottom {
+    transform: none;
+    max-width: 100%;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 767px) {
+  .product-body .product-subtitle {
+    margin: 60px auto 10px;
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .product-body .product-title {
+    font-size: 28px;
+    line-height: 36px;
+    margin-bottom: 20px;
+  }
+
+  .product-body .case-study-image,
+  .product-body .card-wrapper {
+    width: 95%;
+    max-width: 500px;
+    margin: 0 auto;
+    flex-shrink: 1;
+  }
+
+  .product-body .case-study-image {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 5px;
+    border-radius: 10px 10px 0 0;
+  }
+
+  .product-body .mockup {
+    max-height: 120px;
+    margin: 0;
+    flex-shrink: 1;
+    width: auto;
+    max-width: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  .product-body .card-wrapper {
+    padding: 25px 20px 15px;
+    border-radius: 0 0 10px 10px;
+    gap: 8px;
+  }
+
+  /* Vertical adjustment for mobile view */
+  .product-body .product-barcode {
+    height: 80px;
+    margin-top: 40px; /* adjust this value to move barcode up/down */
+  }
+
+  .product-body .app-buttons {
+    margin-top: 80px; /* adjust this value to match barcode level */
+    gap: 8px;
+  }
+
+  .product-body .app-store img,
+  .product-body .google-play img {
+    width: 100px;
+  }
+
+  .product-body .app-store,
+  .product-body .google-play {
+    width: auto;
+    text-align: center;
+  }
+
+  .product-body .product-name,
+  .product-body .product-highlight,
+  .product-body .product-description,
+  .product-body .card-bottom {
+    transform: none;
+    max-width: 100%;
+  }
+}
+
+/* =============================== */
+/* Discover More Button */
+/* =============================== */
+.product-body .discover-button-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.product-body .discover-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #03962b;
+  border-radius: 25px;
+  width: 11rem; /* ≈176px */
+  height: 3.25rem; /* ≈52px */
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  gap: 0.5rem;
+}
+
+.product-body .discover-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.product-body .discover-button span {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 700;
+  font-size: 1rem; /* 16px */
+  line-height: 1.25rem; /* 20px */
+  color: #ffffff;
+}
+
+.product-body .discover-button img {
+  width: 1rem; /* 16px */
+  height: 1rem;
+  object-fit: contain;
+}
+
+/* ============================= */
+/* Responsive Adjustments */
+/* ============================= */
+
+/* Desktop-only adjustments */
+@media (min-width: 1025px) {
+  .product-body .case-study-image {
+    margin-left: 15px;
+  }
+}
+
+/* Tablets / small laptops */
+@media (max-width: 1024px) {
+  .product-body .product-card {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    border-radius: 1px;
+  }
+
+  .product-body .case-study-image,
+  .product-body .card-wrapper {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    flex-shrink: 0;
+  }
+
+  .product-body .case-study-image {
+    border-radius: 1px 1px 0 0;
+    border: 1px solid #D9D9D9;
+    border-bottom: none;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .product-body .card-wrapper {
+    border-radius: 0 0 1px 1px;
+    border: 1px solid #D9D9D9;
+    border-top: none;
+    padding: 40px 25px 20px;
+  }
+
+  .product-body .mockup {
+    max-height: 260px;
+    margin: 0;
+    flex-shrink: 1;
+    display: block;
+    object-fit: cover;
+  }
+
+  .product-body .product-name {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .product-body .product-description {
+    font-size: 15px;
+    line-height: 20px;
+  }
+
+  .product-body .product-barcode {
+    height: 100px;
+  }
+
+  .product-body .app-buttons {
+    gap: 10px;
+  }
+
+  .product-body .app-store img,
+  .product-body .google-play img {
+    width: 100px;
+  }
+
+  .product-body .product-name,
+  .product-body .product-description,
+  .product-body .card-bottom {
+    max-width: 100%;
+  }
+
+  .product-body .discover-button {
+    width: 9.375rem; /* ≈150px */
+    height: 2.8125rem; /* ≈45px */
+  }
+
+  .product-body .discover-button span {
+    font-size: 0.9375rem; /* 15px */
+  }
+
+  .product-body .discover-button img {
+    width: 0.9375rem; /* 15px */
+    height: 0.9375rem;
+  }
+
+  .product-body .discover-button-container {
+    margin-top: 30px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 767px) {
+  .product-body .case-study-image,
+  .product-body .card-wrapper {
+    width: 95%;
+    max-width: 500px;
+    margin: 0 auto;
+    flex-shrink: 1;
+  }
+
+  .product-body .case-study-image {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 5px;
+    border-radius: 1px 1px 0 0;
+    border: 1px solid #D9D9D9;
+    border-bottom: none;
+    gap: 10px;
+  }
+
+  .product-body .card-wrapper {
+    padding: 25px 20px 15px;
+    border-radius: 0 0 1px 1px;
+    border: 1px solid #D9D9D9;
+    border-top: none;
+    gap: 20px;
+  }
+
+  .product-body .mockup {
+    max-height: 120px;
+    margin: 0;
+    flex-shrink: 1;
+    width: auto;
+    max-width: 33%;
+    display: block;
+    object-fit: cover;
+  }
+
+  .product-body .product-name {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .product-body .product-description {
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .product-body .product-barcode {
+    height: 80px;
+  }
+
+  .product-body .app-buttons {
+    gap: 8px;
+  }
+
+  .product-body .app-store img,
+  .product-body .google-play img {
+    width: 100px;
+  }
+
+  .product-body .product-name,
+  .product-body .product-description,
+  .product-body .card-bottom {
+    max-width: 100%;
+  }
+
+  .product-body .discover-button {
+    width: 8.75rem; /* ≈140px */
+    height: 2.5rem; /* ≈40px */
+  }
+
+  .product-body .discover-button span {
+    font-size: 0.875rem; /* 14px */
+  }
+
+  .product-body .discover-button img {
+    width: 0.875rem; /* 14px */
+    height: 0.875rem;
+  }
+
+  .product-body .discover-button-container {
+    margin-top: 25px;
+  }
+}
+
+/* =============================== */
+/* Our Clients Section Container    */
+/* =============================== */
+.product-body .our-clients-section {
+  margin-top: 80px; /* move section down */
+  text-align: center;
+}
+
+/* =============================== */
+/* Our Clients Title               */
+/* =============================== */
+.product-body .our-clients-title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #1a1a1a;
+  margin: 0 auto 10px;
+}
+
+/* Subtitle */
+.product-body .our-clients-subtitle {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  text-align: center;
+  color: #555555;
+  margin: 0 auto 45px;
+}
+
+/* =============================== */
+/* Solution Pills Container        */
+/* =============================== */
+.product-body .solutions-nav {
+  display: flex;
+  gap: 60px; /* space between pills */
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap; /* ✅ allow wrapping on smaller screens */
+  text-align: center; /* ✅ center each line */
+}
+
+/* Individual Pill */
+.product-body .solution-pill {
+  position: relative;
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  color: #1a1a1a;
+  cursor: pointer;
+  padding-bottom: 5px; /* space for underline */
+  display: inline-block;
+  white-space: nowrap; /* ✅ prevent text from breaking mid-word */
+  text-align: center;
+}
+
+/* Active Pill underline matches text width */
+.product-body .solution-pill.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%; /* matches text width */
+  background: #25d366;
+  border-radius: 3px;
+}
+
+/* Optional: spacing dot (if you still want it) */
+.product-body .solution-pill .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(225deg, #f76680 0%, #57007b 100%);
+  border-radius: 50%;
+  margin-left: 6px;
+  vertical-align: middle;
+  visibility: hidden; /* set to visible where needed */
+}
+
+/* =============================== */
+/* Responsive Adjustments          */
+/* =============================== */
+@media (max-width: 1024px) {
+  .product-body .solution-pill {
+    font-size: 18px;
+    line-height: 22px;
+  }
+}
+
+@media (max-width: 767px) {
+  .product-body .solutions-nav {
+    gap: 20px; /* tighter gap for mobile */
+  }
+
+  .product-body .solution-pill {
+    font-size: 16px;
+    line-height: 20px;
+  }
+}
+
+/* =============================== */
+/* Product Card Grid               */
+/* =============================== */
+.product-body .single-product-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row on desktop */
+  gap: 30px;
+  margin: 50px auto 0;
+  max-width: 1200px;
+  justify-items: center; /* ✅ center the card containers */
+}
+
+/* =============================== */
+/* Product Card Styles             */
+/* =============================== */
+.product-body .single-product-card {
+  background: #fff;
+  width: 100%;
+  max-width: 350px;
+  height: auto; /* ✅ allow height to expand based on content */
+  border-radius: 20px;
+  box-shadow: 0px 1px 5px 1px rgba(0, 0, 0, 0.11);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* ✅ change from space-between to flex-start */
+  box-sizing: border-box;
+  overflow: hidden;
+  text-align: left;
+  max-height: 245px;
+}
+
+/* Logo / Avatar */
+.product-body .product-card-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Product Title */
+.product-body .product-card-title {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 30px;
+  color: #1a1a1a;
+  margin: 0 0 5px;
+  text-align: left;
+}
+
+/* Product Description */
+.product-body .product-card-description {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  color: #555555;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* View Product / Link Button */
+.product-body .product-card-link {
+  display: flex;
+  align-items: center;
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #25d366;
+  cursor: pointer;
+  text-decoration: none;
+  margin-bottom: 0; /* ✅ reduced spacing below the button */
+}
+
+.product-body .product-card-link img {
+  margin-left: 5px;
+  width: 16px;
+  height: 16px;
+}
+
+/* Optional: make single product cards responsive */
+@media (max-width: 1024px) {
+  .product-body .single-product-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .product-body .single-product-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* =============================== */
+/* Discover More Button            */
+/* =============================== */
+.product-body .discover-button-container-end {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 40px 0 100px 0; /* spacing above & below */
+}
+
+.product-body .discover-button-end {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #03962b;
+  border-radius: 25px;
+  width: 173px;
+  height: 52px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.product-body .discover-button-end:hover {
+  transform: scale(1.05);
+}
+
+.product-body .discover-button-end span {
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+}
+
+/* =============================== */
+/* Solution Pills (Clients Nav)    */
+/* =============================== */
+.product-body .solutions-nav {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.product-body .solution-pill {
+  position: relative;
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: #1a1a1a;
+  cursor: pointer;
+  padding-bottom: 5px;
+  transition: all 0.3s ease; /* smooth transition on active change */
+}
+
+.product-body .solution-pill:hover {
+  color: #25d366;
+}
+
+.product-body .solution-pill.active {
+  font-weight: 600;
+  color: #25d366;
+}
+
+.product-body .solution-pill.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%; /* ✅ underline matches text width */
+  background-color: #25d366;
+  border-radius: 2px;
+  transition: all 0.3s ease; /* smooth underline animation */
+}
+
+.product-body .solution-pill .dot {
+  display: none; /* hide optional dot */
+}
+
+/* =============================== */
+/* Responsive Adjustments          */
+/* =============================== */
+@media (max-width: 1024px) {
+  .product-body .single-product-cards {
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center; /* center cards in 2-col layout */
+  }
+
+  .product-body .product-card-title {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .product-body .product-card-description {
+    font-size: 15px;
+    line-height: 18px;
+  }
+
+  .product-body .product-card-link {
+    font-size: 14px;
+  }
+
+  .product-body .product-card-link svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .product-body .discover-button-end {
+    width: 150px;
+    height: 45px;
+  }
+
+  .product-body .discover-button-end span {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .product-body .single-product-cards {
+    grid-template-columns: 1fr;
+    justify-items: center; /* ✅ center single column cards */
+  }
+
+  .product-body .product-card-title {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  .product-body .product-card-description {
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .product-body .product-card-link {
+    font-size: 13px;
+  }
+
+  .product-body .product-card-link svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .product-body .discover-button-end {
+    width: 140px;
+    height: 40px;
+  }
+
+  .product-body .discover-button-end span {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,1167 @@
+﻿/* =========================================================
+   MAIN SERVICES (Reference Design – Fully Responsive)
+   ========================================================= */
+
+/* Import Source Sans Pro font */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap');
+
+:root {
+  --card-bg: #343B4F;
+  --page-bg: #071028;
+  --input-bg: rgba(0,0,0,0.12);
+  --muted: rgba(255,255,255,0.6);
+  --green: #8CF21A;
+  --sidebar-width: clamp(200px, 20vw, 250px);
+  --container-padding: clamp(20px, 2.5vw, 32px);
+  --form-gap: clamp(20px, 3vw, 33px);
+  --input-height: clamp(40px, 5vw, 42px);
+  --font-base: clamp(13px, 1.2vw, 15px);
+}
+
+.main-services-section {
+  padding: 10px 14px;          /* ← adjust as needed */
+  margin-left: var(--sidebar-width);  /* keeps it pushed right of sidebar */
+  min-height: calc(100vh - 60px);     /* avoids short content */
+  box-sizing: border-box;
+}
+
+.main-services-wrapper {
+  max-width: 1400px;           /* ← prevents stretching too wide on large screens */
+  margin: 30px;              /* centers content horizontally */
+}
+
+/* Optional: add some breathing room at top */
+.main-services-heading {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+/* Main container & title */
+.main-services-section {
+  display: flex;
+  flex-direction: column;
+  margin-left: 205px;
+  margin-top: -18px;
+  padding: 18px 22px;
+  width: calc(100% - var(--sidebar-width));
+  max-width: 1900px;
+  transition: margin-left 0.3s ease, width 0.3s ease, margin-top 0.3s ease;
+  min-height: calc(100vh - 91px);
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #E7EEF9;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--container-padding);
+  transition: filter 0.3s ease;
+}
+
+.main-content.blurred {
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+/* -------------------- Heading -------------------- */
+.main-services-section .main-services-wrapper {
+  font-family: "Source Sans Pro", sans-serif;
+  color: #e5e7eb;
+}
+
+.main-services-section .main-services-heading {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+/* =========================================================
+   FORM CONTAINER
+   ========================================================= */
+.ms-form {
+  background: #0b1739;
+  border: 0.6px solid #343B4F;
+  box-shadow: 0px 2px 10px rgba(11, 22, 44, 0.05);
+  border-radius: 8px;
+  padding: var(--container-padding);
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ms-row-top {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.ms-row-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.ms-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ms-field-full {
+  width: 100%;
+  max-width: 820px;
+}
+
+.ms-label {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  padding-left: 6px;
+}
+
+.main-services-section .category-tag {
+  font-size: 14px;
+  font-weight: 500;
+  color: #ccc;
+}
+
+/* =========================================================
+   INPUT + TEXTAREA
+   ========================================================= */
+.ms-input {
+  width: 100%;
+  max-width: 320px;
+  height: 44px;
+  background: #081028;
+  border-radius: 6px;
+  /* Secondary Colors/Color 4 */
+  border: 0.6px solid #343B4F;
+  /* General/Shadow 01 */
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+  padding: 10px 14px;
+  color: #AEB9E1;
+  outline: none;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: var(--font-base);
+  line-height: 19px;
+}
+
+.main-services-section .service-input:focus {
+  border-color: #ffffff;
+  outline: none;
+}
+
+.ms-textarea {
+  width: 100%;
+  max-width: 820px;
+  min-height: 90px;
+  background: #081028;
+  border-radius: 6px;
+  /* Secondary Colors/Color 4 */
+  border: 0.6px solid #343B4F;
+  /* General/Shadow 01 */
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+  padding: 14px;
+  color: #AEB9E1;
+  outline: none;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: var(--font-base);
+  line-height: 19px;
+  resize: vertical;
+}
+
+/* =========================================================
+   UPLOAD FIELD (JPG/PNG only)
+   ========================================================= */
+.file-wrap {
+  width: 100%;
+  max-width: 320px;
+  position: relative;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 6px;
+  /* Secondary Colors/Color 4 */
+  border: 0.6px solid #343B4F;
+  /* General/Shadow 01 */
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+  background: #081028;
+  padding: 6px 10px;
+  color: #AEB9E1;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: var(--font-base);
+  line-height: 19px;
+  cursor: pointer;
+}
+
+.main-services-section .upload-box:hover,
+.main-services-section .upload-box:focus-within {
+  border-color: #ffffff;
+  transform: scale(1.01);
+}
+
+.file-placeholder {
+  flex: 1;
+  font-size: var(--font-base);
+  padding-left: 6px;
+  color: #AEB9E1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.upload-icon img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+/* =========================================================
+   DIVIDER + BUTTONS
+   ========================================================= */
+.ms-hr {
+  width: 100%;
+  height: 0px;
+  border-top: 0.6px solid #343B4F;
+  margin: 17px 0;
+  /* Fully responsive to container scaling at all zoom levels */
+  position: relative;
+  left: 0;
+  top: 0;
+}
+
+.ms-form .ms-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: 8px;
+  gap: 12px;
+  margin-top: 13px;
+  width: 100%;
+  margin-left: 0;
+  box-sizing: border-box;
+  min-width: 0; /* Prevent flex item from overflowing */
+}
+
+/* =========================================================
+   FORM ACTIONS ALIGNMENT FIX
+   ========================================================= */
+
+/* Specific targeting for summit button */
+.ms-actions .summit-button,
+.ms-actions button {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+/* Ensure form actions align properly with the right edge */
+.ms-form {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* =========================================================
+   TABLE SECTION
+   ========================================================= */
+.ms-list-box {
+  background: #0B1739;
+  border: 0.6px solid #343B4F;
+  box-shadow: 0px 2px 10px rgba(11, 22, 44, 0.05);
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  margin-top: 24px;
+}
+
+.ms-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  border-bottom: 0.6px solid #343B4F;
+}
+
+.ms-list-title {
+  margin: 0;
+  font-size: 16px;
+  color: #EAF2FF;
+  font-weight: 700;
+}
+
+.ms-list-meta {
+  color: #EAF2FF;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.ms-range {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.ms-muted {
+  color: var(--muted);
+}
+
+.ms-table-head {
+  display: grid;
+  grid-template-columns: 220px 200px 1fr 120px;
+  padding: 14px 22px;
+  border-bottom: 1px solid rgba(255,255,255,0.02);
+  color: rgba(255,255,255,0.75);
+  font-weight: 600;
+  font-size: 14px;
+  align-items: center;
+}
+
+.ms-table-head > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ms-table-head > div:last-child {
+  justify-content: flex-end;
+}
+
+.ms-sort-icon {
+  width: 32px;
+  height: 32px;
+  opacity: 0.6;
+}
+
+.ms-table {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+}
+
+.ms-table-row {
+  display: grid;
+  grid-template-columns: 220px 200px 1fr 120px;
+  gap: 12px;
+  padding: 9px 0;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 15px;
+  color: #AEB9E1;
+  transition: background 0.3s ease;
+  width: 100%;
+  flex-wrap: nowrap;
+}
+
+.ms-table-row.alt-row {
+  background: #0A1330;
+  width: calc(100% + 36px);
+  margin-left: -18px;
+  margin-right: -18px;
+  padding: 9px 18px;
+}
+
+.ms-cell-name {
+  flex: 1 0 30%;
+  min-width: 114px;
+  display: flex;
+  align-items: center;
+  padding: 0 9px;
+}
+
+.ms-name-role {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ms-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(11,23,57,0.6), rgba(3,10,28,0.6));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+.ms-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ms-initials {
+  font-weight: 700;
+  color: #8CF21A;
+  font-size: 14px;
+}
+
+.ms-item-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ms-name {
+  color: #EAF2FF;
+  font-weight: 600;
+}
+
+.ms-filename {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+}
+
+.ms-cell-description {
+  flex: 1 0 40%;
+  min-width: 159px;
+  padding: 0 9px;
+}
+
+.ms-cell-action {
+  flex: 1 0 30%;
+  min-width: 45px;
+  padding: 0 9px;
+  display: flex;
+  justify-content: right;
+}
+
+.ms-actions-cell {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.ms-action-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.ms-action-btn img {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+}
+
+.ms-action-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.85;
+}
+
+.ms-empty {
+  padding: 18px;
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+}
+
+.main-services-section .services-table th {
+  color: #9ca3af;
+  font-weight: 600;
+  background: rgba(15, 23, 42, 0.6);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.main-services-section .services-table tbody tr:hover {
+  background: #112349;
+  transition: background 0.2s ease;
+}
+
+/* Align Action Column Right */
+.main-services-section .services-table th:last-child,
+.main-services-section .services-table td:last-child {
+  text-align: right !important;
+  width: 140px;
+}
+
+.main-services-section .service-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-services-section .service-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* =========================================================
+   ACTION BUTTONS
+   ========================================================= */
+.main-services-section .action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  align-items: center;
+}
+
+.main-services-section .icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.main-services-section .action-icon {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.main-services-section .icon-btn:hover .action-icon {
+  transform: scale(1.15);
+  opacity: 0.9;
+}
+
+/* =========================================================
+   VALIDATION STYLES
+   ========================================================= */
+/* field error text */
+.field-error {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: clamp(11px, 1.1vw, 12px);
+  font-weight: 400;
+  color: #F56565;
+  margin-top: 4px;
+  display: block;
+}
+
+/* input with error state (works for <input>, <select>, <textarea>) */
+.ms-input.error::before,
+.input-error::before {
+  border: 1px solid #F56565 !important;
+  transform: scaleY(1) !important;
+}
+
+/* file wrap error */
+.file-wrap.error::before {
+  border: 1px solid #F56565 !important;
+  transform: scaleY(1) !important;
+}
+
+/* =========================================================
+   EDIT MODAL
+   ========================================================= */
+/* =========================================================
+   EDIT MODAL - Horizontal label + input layout
+   ========================================================= */
+
+.ms-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 10, 28, 0.82);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  z-index: 1200;
+}
+
+.ms-modal-content {
+  background: #0b1739;
+  border: 1px solid #343b4f;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 520px;
+  padding: 24px 28px 32px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  position: relative;
+  color: #e2e8f0;
+}
+
+/* Close button */
+.ms-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.ms-modal-close:hover {
+  color: white;
+}
+
+/* Each field row - horizontal layout */
+.ms-modal-form .ms-modal-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;                    /* space between label and input */
+  margin-bottom: 20px;
+  flex-wrap: wrap;              /* mobile fallback */
+}
+
+/* Label styling */
+.ms-modal-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #cbd5e1;
+  min-width: 100px;             /* fixed width so all labels align nicely */
+  text-align: left;            /* right-align labels for clean look */
+  flex-shrink: 0;
+}
+
+/* Input & Textarea */
+.ms-modal-input,
+.ms-modal-textarea {
+  flex: 1;
+  min-width: 0;                 /* allows it to shrink on small screens */
+  background: #0f1d3a;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  padding: 10px 14px;
+  color: #e2e8f0;
+  font-size: 15px;
+  outline: none;
+}
+
+.ms-modal-input:focus,
+.ms-modal-textarea:focus {
+  border-color: #8cf21a;
+  box-shadow: 0 0 0 3px rgba(140, 242, 26, 0.15);
+}
+
+.ms-modal-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Icon upload field - also horizontal */
+.ms-modal-row.icon-row {
+  align-items: flex-start;      /* better vertical alignment for upload */
+}
+
+.ms-file-wrap {
+  flex: 1;
+  height: 44px;
+  background: #0f1d3a;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.ms-file-wrap:hover,
+.ms-file-wrap:focus-within {
+  border-color: #8cf21a;
+}
+
+.ms-file-placeholder {
+  flex: 1;
+  color: #94a3b8;
+  font-size: 14.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ms-upload-icon {
+  margin-left: 12px;
+  color: #8cf21a;              
+  
+}
+
+.ms-upload-icon {
+  width: 30px;           /* container size */
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-left: 10px;     /* space from text */
+}
+
+.ms-upload-icon img {
+  width: 30px;           /* actual icon size – adjust here */
+  height: 24px;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+/* Optional: make it even smaller */
+.ms-upload-icon img.smaller {
+  width: 14px;
+  height: 14px;
+}
+/* Divider & Button */
+.ms-modal-form .ms-hr {
+  border: none;
+  border-top: 1px solid #343b4f;
+  margin: 24px 0 28px;
+}
+
+.ms-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ms-modal-actions button {
+  background: #39ff14;          /* bright green like your screenshot */
+  color: #0b1739;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 48px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+
+.ms-modal-actions button:hover {
+  background: #4aff30;
+  transform: translateY(-1px);
+}
+
+/* Mobile - stack vertically when screen is small */
+@media (max-width: 520px) {
+  .ms-modal-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .ms-modal-label {
+    text-align: left;
+    min-width: auto;
+  }
+
+  .ms-modal-content {
+    margin: 12px;
+    padding: 20px;
+  }
+}
+
+
+
+
+/* ============================= */
+/* RESPONSIVE - FIELDS SHARE SPACE ON TABLET & MOBILE */
+
+/* Zoom Level Responsiveness: Handle various zoom levels properly */
+/* For 125%+ zoom on desktop resolutions */
+@media (max-width: 1200px) and (min-resolution: 1.25dppx) {
+  .main-services-section {
+    margin-left: 227px;
+    width: calc(100% - 227px);
+    padding-right: 10px;
+  }
+
+  .ms-row-top {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+
+  .ms-row-top > .ms-field:nth-child(-n+3) {
+    width: 320px;
+    min-width: 320px;
+    flex: 0 0 320px;
+  }
+
+  .ms-list-box {
+    width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .main-content {
+    padding: clamp(20px, 3vw, 28px);
+  }
+}
+
+/* Standard zoom responsiveness for tablet devices */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .main-services-section {
+    margin-left: 227px;
+    width: calc(100% - 227px);
+    padding-right: 10px;
+  }
+
+  .ms-row-top {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+
+  .ms-row-top > .ms-field:nth-child(-n+3) {
+    width: 320px;
+    min-width: 320px;
+    flex: 0 0 320px;
+  }
+
+  .ms-list-box {
+    width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .main-content {
+    padding: clamp(20px, 3vw, 28px);
+  }
+}
+
+/* Large mobile devices */
+@media (max-width: 768px) and (min-width: 577px) {
+  .main-services-section {
+    padding: 20px 18px;
+  }
+
+  .ms-input,
+  .file-wrap {
+    height: 43px;
+    padding: 10px 13px;
+  }
+}
+
+/* Tablet devices */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .main-services-section {
+    padding: 20px;
+    margin-left: 20px;
+    width: calc(100% - 40px);
+  }
+}
+
+/* General responsiveness for various zoom levels */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .main-services-section {
+    margin-left: 227px;
+    width: calc(100% - 227px);
+    padding-right: 10px;
+  }
+
+  .ms-row-top {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+  }
+
+  .ms-row-top > .ms-field:nth-child(-n+3) {
+    width: 320px;
+    min-width: 320px;
+    flex: 0 0 320px;
+  }
+
+  .ms-list-box {
+    width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .main-content {
+    padding: clamp(20px, 3vw, 28px);
+  }
+}
+
+/* Mobile devices with common screen sizes */
+@media (max-width: 576px) {
+  .main-services-section {
+    padding: 18px 14px;
+  }
+
+  .ms-title {
+    font-size: 17px;
+  }
+
+  .ms-input,
+  .file-wrap {
+    height: 42px;
+    padding: 9px 12px;
+  }
+}
+
+/* ============================= */
+/* TABLET & MOBILE: ALL FIELDS SHARE SPACE */
+@media (max-width: 768px) {
+  .main-services-section {
+    margin-left: 0;
+    width: 100%;
+    padding: 16px 14px;
+    margin-top: 10px;
+    min-height: calc(100vh - 10px);
+  }
+
+  .main-content {
+    gap: 20px;
+    padding: var(--container-padding);
+  }
+
+  .ms-row-top {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* ALL fields share full width */
+  .ms-field {
+    width: 100% !important;
+    min-width: 100% !important;
+    flex: 1 1 100%;
+  }
+
+  .ms-row-top > .ms-field:nth-child(-n+3) {
+    width: 100% !important;
+    min-width: 100% !important;
+    flex: 1 1 100%;
+  }
+
+  .ms-title {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  .ms-hr {
+    margin: 16px auto 0;
+    transform: scaleY(0.6);
+  }
+
+  /* Mobile table styles */
+  .ms-table-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 14px;
+    margin-bottom: 14px;
+    width: 100%;
+    background: #0B1739;
+    border: 1px solid #343B4F;
+    border-radius: 9px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    animation: fadeIn 0.5s ease-in-out;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .ms-table-row.alt-row {
+    background: #0A1330;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 14px;
+  }
+
+  .ms-table-head {
+    display: none;
+  }
+
+  .ms-cell-name,
+  .ms-cell-description,
+  .ms-cell-action {
+    width: 100%;
+    font-size: 15px;
+    flex: none;
+    padding: 7px 11px;
+    gap: 8px;
+    text-overflow: ellipsis;
+    white-space: normal;
+    position: relative;
+  }
+
+  /* Bold labels for stacked columns */
+  .ms-cell-name::before {
+    content: "Service: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px;
+  }
+
+  .ms-cell-description::before {
+    content: "Description: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px;
+  }
+
+  .ms-cell-action::before {
+    content: "Actions: ";
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-right: 6px;
+  }
+
+  .ms-actions-cell {
+    flex-wrap: wrap;
+    gap: 9px;
+    justify-content: center;
+  }
+
+  .ms-action-btn {
+    min-width: 55px;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ms-action-btn img {
+    width: 23px;
+    height: 23px;
+  }
+
+  .ms-list-meta {
+    font-size: 15px;
+    width: 102px;
+    position: static;
+    text-align: right;
+    margin-left: auto;
+  }
+
+  .ms-list-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 9px;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(11px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .ms-table-row:active {
+    transform: scale(0.98);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+  }
+}
+
+@media (max-width: 480px) {
+  .main-services-section {
+    margin-top: 8px;
+    padding: 12px 10px;
+  }
+
+  .ms-label,
+  .ms-input,
+  .file-wrap {
+    font-size: 13px;
+  }
+
+  .ms-input,
+  .file-wrap {
+    padding: 0 12px;
+    height: 40px;
+  }
+
+  .field-error {
+    font-size: 11px;
+  }
+
+  .ms-hr {
+    margin: 16px auto 0;
+    transform: scaleY(0.6);
+  }
+
+  .ms-actions {
+    justify-content: center;
+  }
+
+  /* Small mobile table adjustments */
+  .ms-cell-name,
+  .ms-cell-description,
+  .ms-cell-action {
+    font-size: 14px;
+    padding: 6px 9px;
+    gap: 7px;
+  }
+
+  .ms-action-btn img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .ms-action-btn {
+    min-width: 50px;
+    min-height: 50px;
+  }
+
+  .ms-list-meta {
+    font-size: 14px;
+    width: 91px;
+  }
+
+  .ms-table-row.alt-row {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 11px;
+  }
+
+  .ms-table-row {
+    padding: 11px;
+    margin-bottom: 11px;
+  }
+
+  .ms-list-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+}
+
+/* Very small mobile devices */
+@media (max-width: 360px) {
+  .main-services-section {
+    margin-top: 6px;
+    padding: 10px 8px;
+  }
+
+  .main-content {
+    padding: 16px;
+  }
+
+  .ms-input,
+  .file-wrap {
+    padding: 8px 10px;
+    height: 38px;
+    font-size: 12px;
+  }
+
+  .ms-label {
+    font-size: 12px;
+  }
+
+  .ms-action-btn {
+    min-width: 45px;
+    min-height: 45px;
+  }
+
+  .ms-action-btn img {
+    width: 18px;
+    height: 18px;
+  }
+}

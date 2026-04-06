@@ -1,0 +1,1458 @@
+﻿/* team.css */
+
+:root{
+  --bg:#071028;
+  --panel:#0c2034;
+  --accent:#1fb6ff;
+  --muted:#94a3b8; 
+  --input:#081827;
+  --text: #FFFFFF;
+  --green:#a6ff3d;
+
+  /* added for client-review style metadata */
+  --cr-green: #8CF21A;             /* green for the numeric range */
+  --cr-muted: rgba(255,255,255,0.6); /* muted/grey for "of X" */
+
+  /* added for error validation */
+  --error: #ff6b6b;
+}
+
+/* wrapper that will be blurred when modal is open */
+.content-wrapper {
+  position: relative;
+  z-index: 1;
+  transition: filter 180ms ease, opacity 180ms ease;
+}
+
+.content-wrapper.blurred {
+  filter: blur(5px); /* your requested blur level */
+  pointer-events: none;
+  user-select: none;
+}
+
+.team-page-root{
+  min-height: 100vh;
+  background: linear-gradient(180deg, #031029 0%, #071430 100%);
+  color: var(--text);
+  padding: 20px 28px;
+  box-sizing: border-box;
+}
+
+.team-title{
+  /*margin-left: 18.23%;*/
+  margin-left: 16%;
+  margin-bottom: 12px;
+  font-weight: 600;
+  
+}
+
+.team-container{
+  margin-left: 16%;
+  margin-right: 2.89%;
+  background: #0B1739;
+  border: 0.6px solid #343B4F;
+  box-shadow: 0px 2px 10px rgba(11, 22, 44, 0.05);
+  padding: var(--container-padding);
+  box-sizing: border-box;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 1220px;
+}
+
+.row{
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.three-cols{
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.field{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-label{
+  font-family: 'Source Sans Pro', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+  padding-left: 6px;
+}
+
+.input, .select, .textarea{
+  background: #081028;
+  border: 0.6px solid #343B4F;
+  padding: 10px 14px;
+  border-radius: 6px;
+  color: #AEB9E1;
+  outline: none;
+  box-sizing: border-box;
+  flex: 1;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 400;
+  font-size: var(--font-base);
+  line-height: 19px;
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+}
+
+.input::placeholder, .textarea::placeholder{
+  width: 208px;
+  height: 19px;
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 19px;
+  display: flex;
+  align-items: center;
+  color: #AEB9E1;
+  opacity: 1;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.select{
+  appearance: none;
+  position: relative;
+  color: var(--muted);
+  padding: 12px 34px 12px 14px;
+}
+
+.select::after {
+  content: '';
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 5px solid var(--muted);
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.select option{
+  color: var(--text);
+  background: var(--input);
+}
+
+.select option:disabled{
+  color: var(--muted);
+}
+
+.select.has-value {
+  color: var(--text);
+}
+
+.textarea{
+  min-height: 95px;
+  resize: vertical;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 16px 16px 60px;
+  width: 100%;
+  max-width: 829.16px;
+  height: 95px;
+  background: #081028;
+  border: 0.6px solid #343B4F;
+  box-shadow: 1px 1px 1px rgba(16, 25, 52, 0.4);
+  border-radius: 4px;
+}
+
+.photo-row{
+  align-items: flex-start;
+}
+
+.photo-field{
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  max-width: 280px;
+}
+
+.photo-field .field-label{
+  margin-right: 8px;
+  white-space: nowrap;
+}
+
+.avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-stack{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.photo-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  width: 100%;
+}
+
+.avatar-placeholder .avatar-icon{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.avatar-icon img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.avatar{
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(31, 182, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.link-btn{
+  background: none;
+  border: none;
+  color: #f87171;
+  cursor: pointer;
+  padding: 0;
+  font-size: 13px;
+}
+
+.link-btn.change{
+  color: #60f0b6;
+
+}
+
+.link-btn.delete{
+  color: #ff6b6b;
+}
+
+.photo-drop{
+  flex: 1;
+  min-height: 127px;
+  border-radius: 6px;
+  border: 2px dashed rgba(24, 243, 4, 0.464);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.photo-drop.error {
+  border-color: var(--error);
+}
+
+.drop-inner{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.drop-icon{
+  width: 40px;
+  height: 40px;
+  margin-bottom: 8px;
+}
+
+.drop-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.drop-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  text-align: center;
+}
+
+.drop-line{
+  font-size: 12px;
+  color: var(--green);
+}
+
+.drop-sub{
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.empty-field{
+  flex: 1;
+}
+
+.fullwidth{
+  width: 100%;
+}
+
+.description-field .textarea{
+  min-height: 72px;
+}
+
+.divider{
+  width: 100%;
+  height: 0px;
+  border-top: 0.6px solid #343B4F;
+  margin: 17px 0;
+  /* Fully responsive to container scaling at all zoom levels */
+  position: relative;
+  left: 0;
+  top: 0;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+  
+}
+
+.add-employee-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 61px;
+  gap: 8px;
+  width: 221px;
+  height: 48px;
+  background: #93F02F;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Source Sans Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: #0B1739;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+.cancel-btn {
+  background: none;
+  border: 1px solid var(--muted);
+  color: var(--muted);
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* =====================
+  Modal styles for Employee Update Form
+  - Styles for modal overlay, dialog, and form fields
+  - Used in TeamPage for editing employee details
+====================== */
+.TMmodal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 1200;
+  margin-top: 0; /* avoid relative shift for overlay */
+}
+
+.editTMmodal {
+  position: relative;
+  top: auto;
+  background-color: #031029;
+  height: 600px;
+  width: 600px;
+  z-index: 1201;
+}
+
+.editTMmodal {
+  top: 9.75%;
+   background-color: #031029;
+   height: 600px;
+   width: 600px;
+
+}
+
+.TMmodal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #031029;
+  padding-left: 50px;
+  padding-top: 30px;
+  
+}
+
+.form-details {
+  
+  
+  width: 650px;
+  height: 455px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-left: 0%;
+ 
+}
+
+.TMmodal-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 18px;
+  margin-left: 4px;
+  color: var(--text);
+}
+
+.row-field {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.name-row, .position-row, .linkedin-row {
+  min-height: 42px;
+}
+
+.photo-row {
+  min-height: 127px;
+}
+
+.desc-row {
+  min-height: 82px;
+}
+
+.row-field.description-field {
+  align-items: flex-start;
+}
+
+.row-field.photo-block {
+  align-items: flex-start;
+}
+
+.row-field.photo-block .field-label {
+  width: 103px;
+}
+
+.photo-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.photo-block-inner {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  flex: 1;
+}
+
+.photo-left {
+  min-width: 48px;
+  width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.TMmodal-drop {
+  width: 301.5px;
+  height: 127px;
+  min-height: auto;
+  flex: none;
+  border-radius: 4px;
+  border: 0.6px dashed  rgba(24, 243, 4, 0.464);
+}
+
+.TMmodal-drop.error {
+  border-color: var(error);
+}
+
+.editTMmodal .avatar {
+  width: 48px;
+  height: 48px;
+  border: none;
+  box-shadow: none;
+}
+
+.editTMmodal .avatar-placeholder .avatar-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--accent);
+}
+
+.editTMmodal .avatar-icon img {
+  width: 28px;
+  height: 28px;
+}
+
+.editTMmodal .link-btn.delete {
+  width: 42px;
+  height: 19px;
+}
+
+.TMmodal-actions {
+  justify-content: none;
+  display: flex;
+  margin-right: 8%;
+  gap: 8px;
+}
+
+.editTMmodal .row-field .field-label {
+  min-width: 103px;
+}
+
+.editTMmodal .input, .editTMmodal .select, .editTMmodal .textarea {
+  width: 301.5px;
+  flex: none;
+}
+
+.spacer {
+  width: 50px;
+}
+
+/* Team list */
+.team-list {
+  margin-left: 16%;
+  margin-right: 2.89%;
+  background: #0B1739;
+  border: 0.6px solid #343B4F;
+  box-shadow: 0px 2px 10px rgba(11, 22, 44, 0.05);
+  padding: var(--container-padding);
+  border-radius: 8px;
+  margin-top: 40px;
+  min-width: 1220px;
+  overflow-x: auto;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  border-bottom: 0.6px solid #343B4F;
+  gap: 12px;
+  min-height: 60px;
+}
+
+.list-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  color: #EAF2FF;
+}
+
+/* metadata container in the top-right of the list card */
+.cr-list-meta {
+  font-size: 13px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  /* small visual nudge so it sits aligned with title center-line */
+  transform: translateY(1px);
+}
+
+/* numeric range (e.g. "0 - 0") — highlighted green */
+.cr-range {
+  color: var(--cr-green);
+  font-weight: 700;
+}
+
+/* the "of 0" part — muted/grey color */
+.cr-muted {
+  color: var(--cr-muted);
+  font-weight: 400;
+}
+
+/* Team table styles */
+.team-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: #FFFFFF;
+}
+
+.team-table th,
+.team-table td {
+  padding: 12px 16px;
+  /*text-align: left;*/
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+.team-table th {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.tm-link {
+  color: #AEB9E1;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.tm-link:hover,
+.tm-link:focus {
+  color: #EAF2FF;
+  text-decoration: none;
+}
+
+/* Separate styles for each header title */
+.th-name {
+  /*width: 25%;*/
+  text-align: left;
+}
+
+.th-position {
+  width: 15%;
+  text-align: left;
+}
+
+.th-linkedin {
+  width: 20%;
+  text-align: left;
+}
+
+.th-description {
+  width: 30%;
+  text-align: left;
+}
+
+.th-action {
+  width: 10%;
+  text-align: right;
+  padding-right: 0px;
+}
+.team-table td.td-action { /* cell */
+  width: 80px;         /* match header */
+  padding-right: 0px;  /* tighten right padding */
+  padding-left: 58px;   /* optional: reduce left padding too */
+}
+.action-group {
+  display: inline-flex;      /* keep it sized to its content */
+  gap: 4px;                  /* <-- reduce this number to tighten spacing (e.g. 4px or 2px) */
+  align-items: right;
+  justify-content: right; /* keeps buttons aligned to the right edge of the cell */
+}
+
+/* ensure action buttons themselves don't add extra margin */
+.action-group .action-btn {
+  margin: 0;                 /* override any global margin */
+  padding: 4px;              /* slightly tighter touch area; increase if you need larger click target */
+}
+
+.name-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.list-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(78, 78, 248, 0.12);
+}
+
+.list-avatar-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(180deg,#a2aeb7,#b3bac0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px 8px;
+  margin: 0 4px;
+  display: inline-flex;
+  align-items: right;
+  justify-content: right;
+  transition: opacity 0.2s;
+}
+
+.action-btn:hover {
+  opacity: 0.7;
+}
+
+.action-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  display: block;
+  align-items: right;
+  justify-content: right;
+  
+}
+
+.action-btn.edit .action-icon {
+  filter: brightness(0) saturate(100%) invert(87%) sepia(10%) saturate(1844%) hue-rotate(39deg) brightness(102%) contrast(106%);
+  align-items: right;
+  justify-content: right;
+}
+
+.action-btn.delete .action-icon {
+  filter: brightness(0) saturate(100%) invert(51%) sepia(92%) saturate(2481%) hue-rotate(334deg) brightness(101%) contrast(101%);
+  align-items: right;
+  justify-content: right;
+  
+}
+
+/* Pagination box */
+.pagination-box {
+  width: 1220px;
+  margin-left: 16%;
+  margin-right: 2.89%;
+}
+
+/* Fullscreen backdrop — used to detect outside clicks and ensure z-index coverage */
+.success-popup-backdrop {
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0; */
+  z-index: 9999;
+  pointer-events: auto;
+  /* no visible background; change if you want dimming */
+}
+
+/* Popup wrapper positioned top-center (inside the backdrop) */
+.success-popup-container {
+  position: fixed;
+  top: 16px; /* distance from top; tweak if needed */
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none; /* let inner popup handle clicks */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 8px;
+  animation: success-popup-slide 220ms ease-out;
+  z-index: 9999;
+}
+
+/* Actual popup box */
+.success-popup {
+  pointer-events: auto; /* enable interactions */
+  min-width: 260px;
+  max-width: 94vw;
+  background: #1f2937;
+  color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  padding: 12px 14px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+/* Icon styling to match the green check circle in the picture */
+.success-popup .popup-icon {
+  width: 24px;
+  height: 24px;
+  background: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* content layout */
+.success-popup .popup-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.success-popup .popup-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+.success-popup .popup-message {
+  font-size: 13px;
+  line-height: 1.2;
+  color: #94a3b8;
+}
+
+/* close button (small X) */
+.success-popup .popup-close {
+  margin-left: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 4px;
+  color: #94a3b8;
+}
+
+/* entrance animation */
+@keyframes success-popup-slide {
+  from { transform: translateX(-50%) translateY(-8px); opacity: 0; }
+  to   { transform: translateX(-50%) translateY(0); opacity: 1; }
+}
+
+/* responsive tweak */
+@media (max-width: 420px) {
+  .success-popup-container { top: 10px; padding: 6px; }
+  .success-popup { min-width: 220px; padding: 10px; }
+}
+
+/* Delete Popup wrapper positioned top-center */
+.delete-popup-container {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 8px;
+  animation: success-popup-slide 220ms ease-out;
+  z-index: 9999;
+}
+
+/* Override styles for the delete popup */
+.delete-popup-container .popup.delete {
+  pointer-events: auto;
+  min-width: 260px;
+  max-width: 94vw;
+  background: #1f2937;
+  color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  padding: 12px 14px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-family: 'Source Sans Pro', sans-serif;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+}
+
+/* responsive tweak for delete popup */
+@media (max-width: 420px) {
+  .delete-popup-container { top: 10px; padding: 6px; }
+  .delete-popup-container .popup.delete { min-width: 220px; padding: 10px; }
+}
+
+/* Sort icon styles */
+.sort-icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 4px;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+/* Validation error styles */
+.input.error,
+.select.error,
+.textarea.error {
+  border-color: var(--error);
+}
+
+.field-error {
+  color: var(--error);
+  font-size: 12px;
+}
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+/* =====================
+   Responsive styles for Employee Update Modal
+   - Adjusts modal and form layout for smaller screens
+====================== */
+@media (max-width: 1200px) and (min-width: 1025px) {
+  .team-container,
+  .team-list,
+  .pagination-box {
+    min-width: auto;
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+  
+  .team-title {
+    margin-left: 5%;
+  }
+}
+
+/* iPad-sized screens (769px-1024px) */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .team-page-root {
+    margin-left: 227px;
+    width: calc(100% - 227px);
+  }
+  
+  .team-container,
+  .team-list,
+  .pagination-box {
+    min-width: auto;
+    margin-left: 0;
+    width: 100%;
+  }
+  
+  .team-title {
+    margin-left: 0;
+  }
+  
+  /* Ensure form elements scale properly on iPad */
+  .form {
+    width: 100%;
+    max-width: 800px; /* Prevent overly wide forms on large tablets */
+    margin: 0 auto; /* Center the form */
+    padding: 20px;
+  }
+  
+  .field {
+    width: 100%;
+  }
+  
+  .input, .select, .textarea {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .row {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .three-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 980px){
+  .team-page-root {
+    padding: 15px 20px;
+  }
+  
+  .three-cols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-container{
+    position: static;
+    margin: 10px;
+    padding: 20px;
+    gap: 14px;
+    min-width: auto;
+  }
+
+  .row{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .photo-row{
+    flex-direction: column;
+  }
+
+  .photo-field{
+    max-width: none;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .editTMmodal {
+    position: fixed;
+    left: 10px;
+    right: 10px;
+    top: 8%;
+    width: auto;
+    height: auto;
+    padding: 20px;
+  }
+
+  .TMmodal-content {
+    gap: 12px;
+    padding-left: 20px;
+    padding-top: 20px;
+  }
+
+  .form-details {
+    width: auto;
+    height: auto;
+    gap: 20px;
+  }
+
+  .photo-block-inner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .row-field {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .team-list {
+    margin: 10px;
+    padding: 20px;
+    min-width: auto;
+  }
+
+  .pagination-box {
+    margin: 10px;
+    width: auto;
+  }
+
+  .list-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .team-table th,
+  .team-table td {
+    padding: 10px 12px;
+  }
+
+  .th-position,
+  .th-linkedin,
+  .th-description,
+  .th-action {
+    width: auto;
+  }
+
+  .action-group {
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-page-root {
+    padding: 10px 15px;
+  }
+
+  .team-title {
+    margin-left: 0;
+    text-align: center;
+    font-size: 20px;
+  }
+
+  .team-container,
+  .team-list {
+    margin: 0;
+    padding: 15px;
+    border-radius: 4px;
+  }
+    
+  .field-label {
+    font-size: 12px;
+  }
+    
+  /* Adapt form elements */
+  .row {
+    flex-direction: column;
+    gap: 16px;
+  }
+    
+  .field {
+    width: 100%;
+  }
+    
+  .photo-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+    
+  .photo-block {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .input, .select, .textarea {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .avatar-placeholder .avatar-icon,
+  .avatar {
+    width: 60px;
+    height: 60px;
+  }
+
+  .avatar-icon img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .photo-drop {
+    min-height: 100px;
+  }
+
+  .drop-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .drop-line,
+  .drop-sub {
+    font-size: 11px;
+  }
+
+  .add-employee-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .cancel-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  .editTMmodal {
+    top: 5%;
+    padding: 15px;
+  }
+
+  .TMmodal-title {
+    font-size: 16px;
+  }
+
+  .TMmodal-drop {
+    width: 100%;
+    height: 100px;
+  }
+
+  .editTMmodal .input,
+  .editTMmodal .select,
+  .editTMmodal .textarea {
+    width: 100%;
+  }
+
+  .editTMmodal .row-field .field-label {
+    min-width: auto;
+    width: 100%;
+  }
+
+  .list-header h3 {
+    font-size: 16px;
+  }
+
+  .cr-list-meta {
+    font-size: 12px;
+  }
+
+  /* Make table responsive by allowing horizontal scroll */
+  .team-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .team-table thead,
+  .team-table tbody,
+  .team-table th,
+  .team-table td,
+  .team-table tr {
+    display: block;
+  }
+
+  .team-table th {
+    display: none; /* Hide headers on small screens, or use data-labels */
+  }
+
+  .team-table tr {
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+  }
+
+  .team-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    position: relative;
+    white-space: normal;
+  }
+
+  .team-table td:before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    width: calc(50% - 20px);
+    white-space: nowrap;
+    text-align: left;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .name-cell {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .list-avatar,
+  .list-avatar-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .action-btn {
+    padding: 4px 6px;
+  }
+
+  .action-icon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .pagination-box {
+    margin: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-page-root {
+    padding: 8px 10px;
+  }
+
+  .team-title {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .team-container,
+  .team-list {
+    padding: 10px;
+  }
+
+  .row {
+    gap: 15px;
+  }
+
+  .field {
+    gap: 6px;
+  }
+
+  .input, .select, .textarea {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .photo-field {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .photo-actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .add-employee-btn,
+  .cancel-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .editTMmodal {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  .TMmodal-content {
+    padding: 15px;
+  }
+
+  .TMmodal-actions {
+    flex-direction: column;
+    margin-right: 0;
+    gap: 8px;
+  }
+
+  .TMmodal-actions button {
+    width: 100%;
+  }
+
+  .team-table td {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .team-table td:before {
+    font-size: 12px;
+  }
+
+  .name-cell {
+    gap: 6px;
+  }
+
+  .list-avatar,
+  .list-avatar-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .action-group {
+    gap: 2px;
+  }
+
+  .action-btn {
+    padding: 2px 4px;
+  }
+
+  .action-icon {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* Convert table to card layout on small screens */
+@media (max-width: 480px) {
+  .team-table {
+    display: block;
+  }
+  
+  .team-table tr {
+    display: block;
+    border: 0.6px solid #343B4F;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: #0B1739;
+    box-shadow: 0px 2px 10px rgba(11, 22, 44, 0.05);
+  }
+  
+  .team-table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border: none;
+    position: relative;
+  }
+  
+  .team-table td:before {
+    content: attr(data-label);
+    position: relative;
+    left: 0;
+    width: auto;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: 600;
+    color: #EAF2FF;
+    margin-right: 10px;
+  }
+  
+  .action-group {
+    justify-content: center;
+  }
+  
+  .action-btn {
+    margin: 0 4px;
+  }
+}
+
+/* Flexible scaling for different zoom levels */
+/* Use clamp() function for responsive sizing */
+@media (min-width: 768px) {
+  .input, .select, .textarea {
+    padding: clamp(8px, 1.2vw, 14px) clamp(10px, 1.5vw, 16px);
+    font-size: clamp(14px, 1.8vw, 16px);
+  }
+  
+  .add-employee-btn {
+    padding: clamp(12px, 1.5vw, 16px) clamp(40px, 5vw, 65px);
+    font-size: clamp(14px, 1.8vw, 18px);
+  }
+  
+  .field {
+    gap: clamp(6px, 1vw, 10px);
+  }
+}
+
+/* Specific handling for iPad Pro devices */
+@media screen and (min-width: 834px) and (max-width: 1100px) and (min-height: 1100px) {
+  .form {
+    max-width: 700px;
+    padding: 24px;
+  }
+  
+  .input, .select, .textarea {
+    padding: 12px 16px;
+    font-size: 16px; /* Slightly larger for iPad Pro */
+  }
+  
+  .field {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .row {
+    width: 100%;
+    gap: 20px;
+  }
+}

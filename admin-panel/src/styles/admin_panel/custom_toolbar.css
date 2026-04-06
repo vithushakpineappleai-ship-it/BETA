@@ -1,0 +1,282 @@
+/* ========================== */
+/* Custom Toolbar Styles      */
+/* ========================== */
+
+/* Outer Toolbar Container */
+.custom-toolbar {
+  box-sizing: border-box;
+  background: #081028;
+  padding: 7px 10px; /* Changed from 7px 5px to match .ql-editor */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 120%;
+  min-height: 50px; /* Match new_blog.css */
+  gap: 4px;
+  flex-wrap: wrap;
+  border: none !important;
+  border-bottom: 1px solid #343B4F !important;
+  border-radius: 4px 4px 0 0;
+}
+
+/* Buttons and Dropdowns */
+.custom-toolbar button,
+.custom-toolbar select {
+  background: transparent !important;
+  border: none !important;
+  color: #AEB9E1 !important;
+  cursor: pointer;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 11px; /* Match new_blog.css */
+  outline: none !important;
+  transition: all 0.2s ease;
+  padding: 2px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover states */
+.custom-toolbar button:hover,
+.custom-toolbar select:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #FFFFFF !important;
+}
+
+/* Active states */
+.custom-toolbar button.ql-active {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #FFFFFF !important;
+}
+
+.custom-toolbar button svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Custom toolbar button styles */
+.custom-toolbar-button {
+  background: transparent !important;
+  border: none !important;
+  color: #AEB9E1 !important;
+  cursor: pointer;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 11px;
+  outline: none !important;
+  transition: all 0.2s ease;
+  padding: 2px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+}
+
+.custom-toolbar-button:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #FFFFFF !important;
+}
+
+.custom-list-button {
+  background: transparent !important;
+  border: none !important;
+  color: #AEB9E1 !important;
+  cursor: pointer;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 11px;
+  outline: none !important;
+  transition: all 0.2s ease;
+  padding: 2px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+}
+
+.custom-list-button:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #FFFFFF !important;
+}
+
+/* Ensure our custom buttons don't inherit Quill's problematic behaviors */
+.custom-toolbar-button,
+.custom-list-button,
+.custom-format-button {
+  user-select: none;
+  touch-action: manipulation;
+  pointer-events: auto;
+}
+
+/* Remove any default Quill list buttons that might still appear */
+.ql-toolbar .ql-list {
+  display: none !important;
+}
+
+/* Override default Quill button behaviors more forcefully */
+#custom-toolbar .custom-list-button,
+#custom-toolbar button[onclick^="handleListClick"] {
+  user-select: none;
+  touch-action: manipulation;
+}
+
+/* Adjust dropdowns */
+.custom-toolbar select.ql-font,
+.custom-toolbar select.ql-size,
+.custom-toolbar select.ql-color,
+.custom-toolbar select.ql-background {
+  padding: 2px 4px;
+  border-radius: 4px;
+  background: #081028 !important;
+  color: #AEB9E1 !important;
+  border: 0.6px solid #343B4F !important;
+}
+
+.custom-toolbar select option {
+  background: #081028;
+  color: #AEB9E1;
+}
+
+/* Icons */
+.custom-toolbar svg,
+.ql-toolbar svg {
+  color: #AEB9E1;
+  stroke-width: 1.8;
+  width: 16px;
+  height: 16px;
+  transition: color 0.2s ease;
+}
+
+.custom-toolbar button:hover svg,
+.ql-toolbar button:hover svg {
+  color: #FFFFFF;
+}
+
+.custom-toolbar button.ql-active svg,
+.ql-toolbar button.ql-active svg {
+  color: #FFFFFF;
+}
+
+/* ============================= */
+/* Quill Default Picker Overrides */
+/* ============================= */
+.ql-toolbar {
+  border: none !important;
+  border-bottom: 1px solid #343B4F !important;
+  background: transparent !important;
+}
+
+.ql-toolbar .ql-picker {
+  color: #AEB9E1 !important;
+}
+
+.ql-toolbar .ql-picker-options {
+  background: #081028 !important;
+  border: 0.6px solid #343B4F !important;
+  border-radius: 4px;
+}
+
+.ql-toolbar .ql-picker-label::before {
+  color: #AEB9E1 !important;
+}
+
+/* List, Align, Script Buttons */
+.ql-toolbar button.ql-list,
+.ql-toolbar button.ql-align,
+.ql-toolbar button.ql-script,
+.ql-toolbar button.ql-bold,
+.ql-toolbar button.ql-italic,
+.ql-toolbar button.ql-underline,
+.ql-toolbar button.ql-strike {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+
+.ql-toolbar button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ql-toolbar button.ql-active {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #FFFFFF !important;
+}
+
+/* Custom Buttons */
+.ql-pin,
+.ql-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+
+.ql-pin:hover,
+.ql-image:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ql-pin:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+}
+
+/* ============================= */
+/* Remove White Borders + Text Color */
+/* ============================= */
+.ql-container {
+  border: none !important;
+  background: transparent !important;
+}
+
+.ql-editor {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  color: #FFFFFF !important;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Placeholder text color */
+.ql-editor.ql-blank::before {
+  color: rgba(255, 255, 255, 0.5) !important;
+  font-style: normal;
+}
+
+/* ============================= */
+/* Responsive                   */
+/* ============================= */
+@media (max-width: 768px) {
+  .custom-toolbar {
+    gap: 4px;
+    padding: 5px 8px;
+    min-height: 42px;
+  }
+
+  .custom-toolbar button,
+  .custom-toolbar select {
+    font-size: 10px;
+    padding: 1px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .custom-toolbar svg {
+    width: 14px;
+    height: 14px;
+  }
+}
